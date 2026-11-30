@@ -28,6 +28,14 @@ Pause entre les parties : 30 minutes par défaut ; Williams dit chaque jour s'il
 
 ## Séances
 
+## 2026-11-30 · Lektion 2 (Start) — 21:18 tippt « lektion 2 » → L2 noch einmal komplett in den Chat (die Sprachstimme fand Teil 1 nicht).
+
+## 2026-11-29/30 · Lektion 1 — nur Übungen ✓ (vocal, Übungsblatt mit 42 Aufgaben, Teile 1–5, Pausen 20/20/20 Min)
+- Aufwärmen Dann/Deshalb/Wenn/weil ✓ · Teil 1 Wörter ✓ · Teil 2 Position 2 ✓ · Teil 3 Satzklammer, Fragen, Te-Mo-Lo ✓ (fast fehlerfrei) · Teil 4 Deklination ✓ · Teil 5: **Diktat auf seinen Wunsch übersprungen**, Sprechen (letzter Dienst) ✓.
+- Stärken: Satzklammer und Fragen sicher · Te-Mo-Lo sofort · *mit meiner Kollegin, zu meinem Arzt, meinen Termin, mit meinem Kind* richtig · korrigiert sich selbst · *Versichertenkarte* jetzt gut ausgesprochen.
+- Schwierigkeiten: Subjekt fehlt nach *Wenn …,* / *Dann* (sagt « ist korrekt ») · Dativ fem. *der/meiner* bei *bei* und *geben* · *gehen/geben*, *fühlen/füllen* · Perfekt mit *sein* (*ist gelaufen*) · *warten auf* · **Aussprache *Ärztin* (« ersten ») und *Tachykardie* (« Tarikadi »)**.
+- Offen: Diktat L1-Übungen · Hausaufgabe 5 + 3 Sätze (Übung M) noch nicht geschickt.
+
 ## 2026-11-25 · Lektion 1 komplett ✓ (vocal, ~19:20–22:30, 6 Teile, Pausen 20/20/30/20 Min)
 - Teile: 1 Wörter + *sich anmelden bei* ✓ · 2 *ausfüllen* + Satzklammer + Check ✓ · 3 Text, Nacherzählen, Hauptaussage, 6 Fragen ✓ · 4 Grammatik/Konnektoren + Training 1–8 ✓ · 5 Im Leben (Rollenspiel Empfang) + Aussprache ✓ · 6 Diktat (4 Sätze, buchstabiert), Übersetzung, Deklination Etappe 2 (mein/meinen/meinem/meiner) ✓
 - Stärken: Position 2 nach Zeitangabe meist sofort richtig · Satzklammer mit Modalverb und Perfekt · Ja/Nein- und W-Fragen · *zu* + Infinitiv (*auszufüllen, anzurufen*) neu verstanden, spontan *Ich brauche keine Pause zu machen* · korrigiert sich oft selbst · Geburtsdatum mit Jahreszahl richtig · Aussprache ch (ich/ach) gut nach Hinweis.
