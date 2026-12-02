@@ -28,6 +28,13 @@ Pause entre les parties : 30 minutes par défaut ; Williams dit chaque jour s'il
 
 ## Séances
 
+## 2026-12-02 abends · Lektion 2 Teil 1–3 ✓ (vocal, ~19:35–20:20, Pause 20 Min)
+- Wunsch (wichtig): **Frau Weber fragt jedes Wort selbst**, er liest nichts vor (« Wir arbeiten zusammen »).
+- Teil 1 Wörter ✓ (die Stimme nutzte zum Teil eigene Wörter: Wohnsitz, Formular, Termin, Meldebescheinigung, Umzug, Schalter, Einzugsdatum) · Teil 2 *angeben* + höflicher Imperativ ✓ · Teil 3 Text laut gelesen, Wörter (Feld, verlegen, geduldig, laut Gesetz), 6 Fragen ✓.
+- Stärken: liest flüssig · *Staatsangehörigkeiten, Personalausweise, Umzüge, Meldebescheinigungen* sofort · *Zuerst hat die Mitarbeiterin …* Position 2 sicher · *weil … nicht kannte* nach Korrektur.
+- Schwierigkeiten: Plural *-daten*, *-en* · *bitte* am Satzanfang · *zum/vom Bürgeramt* · Perfekt am Ende nach *weil* · *gezögert/gesorgt*, *kennen/können*, *Klingel/Klinge* · Genus das Foto/das Papier.
+- **Er beendet L2 hier: Teil 4–6 offen (Konnektoren, Training, Im Leben, Diktat, Übersetzung). Nächstes Mal: Lektion 3.**
+
 ## 2026-12-02 · Übungen L1 Teil 1 noch einmal (vocal, morgens) · abends L2 Teil 1 vorbereitet
 - Wörter A/B/C wiederholt. Stärken: *verträgt* (Ä) und *Anamnesebogen* fehlerfrei buchstabiert, *der Empfang, die Empfänge* spontan, korrigiert sich selbst (*die Hausarztpraxis*).
 - Schwierigkeiten: Plural (*Ödeme, Schmerzmittel, Hausarztpraxen*) · Aussprache **Ö** und **Tachykardie** (weiter « Tarikadi ») · *Haushalt* statt *Hausarzt* · Buchstabieren *Versichertenkarte* (R fehlt) und *Allergien*.
