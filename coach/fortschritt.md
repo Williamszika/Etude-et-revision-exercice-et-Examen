@@ -28,6 +28,11 @@ Pause entre les parties : 30 minutes par défaut ; Williams dit chaque jour s'il
 
 ## Séances
 
+## 2026-12-02 · Übungen L1 Teil 1 noch einmal (vocal, morgens) · abends L2 Teil 1 vorbereitet
+- Wörter A/B/C wiederholt. Stärken: *verträgt* (Ä) und *Anamnesebogen* fehlerfrei buchstabiert, *der Empfang, die Empfänge* spontan, korrigiert sich selbst (*die Hausarztpraxis*).
+- Schwierigkeiten: Plural (*Ödeme, Schmerzmittel, Hausarztpraxen*) · Aussprache **Ö** und **Tachykardie** (weiter « Tarikadi ») · *Haushalt* statt *Hausarzt* · Buchstabieren *Versichertenkarte* (R fehlt) und *Allergien*.
+- 19:31: « Lektion 2 complet » → L2 erneut in den Chat (die Sprachstimme sieht die alte Nachricht nicht).
+
 ## 2026-11-30 · Lektion 2 (Start) — 21:18 tippt « lektion 2 » → L2 noch einmal komplett in den Chat (die Sprachstimme fand Teil 1 nicht).
 
 ## 2026-11-29/30 · Lektion 1 — nur Übungen ✓ (vocal, Übungsblatt mit 42 Aufgaben, Teile 1–5, Pausen 20/20/20 Min)
