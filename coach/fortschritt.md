@@ -28,6 +28,15 @@ Pause entre les parties : 30 minutes par défaut ; Williams dit chaque jour s'il
 
 ## Séances
 
+## 2026-11-23 – 12-02 · Pflegekurse (Skill cours-de-pflege), parallel zu Deutsch täglich
+- **Demenz** (Bibliothek): Kap. 1–4 geübt. **Als Nächstes Kap. 5–8.**
+- **Pflege bei Fieber** (Einstieg + Fieberphasen/-senkung): Abschrift `Wissen/160-pflege-bei-fieber-abschrift.md`, PDFs in `PDFs-neu/`. Besprochen: Fieberphasen, Schüttelfrost, Blutkultur, Intertrigo, Paracetamol-Steckbrief (deutsche Quellen), Vitalzeichen. Hinweis: Fieberkrampf-Zahl 5 % vs. 3 % in den Unterlagen widersprüchlich.
+- **Hormonsystem** (Endokrinologie, pptx → PDF): `Wissen/161-hormonsystem-abschrift.md`. Teile 1–4, endokrin/exokrin/autokrin/parakrin, Gruppe B (Plakat). Hinweis: Folie 5 sagt „exokrine Drüsen geben Hormone ab“ – mit Dozentin klären.
+- **Verdauungssystem** (8 PDFs): `Wissen/162-verdauungssystem-abschrift.md`, `163-dickdarm-bilder-erklaert.md`, beschriftete Bilder in `Wissen/bilder-verdauung-dickdarm/`. Hinweise: PDF 1 S. 5 „Enzyme werden umgewandelt“ unklar; Leber-PDF hat stumme Abbildungen.
+- **Präsentation Dickdarm** (Gruppe, 03.12.): Slides-Artifact https://claude.ai/artifact/9DkwgZhBQVHTacfqNiVyJ6 – 12 Folien (Definition, Lage, Abschnitte, Merkmale, Valva, Rektum, Schleimhaut, Funktionen, Innervation, Pflege, Merke). Offen: Gruppennamen auf der Titelfolie.
+- **Klausur 15.01.2027**: Gesundheitsförderung, Prävention, Beratung + ein Organsystem — Organsystem noch offen; Lernplan, sobald bekannt.
+- Deutsch dabei: 18 echte Fehler ins Fehlerheft (02.12.).
+
 ## 2026-12-02 abends · Lektion 2 Teil 1–3 ✓ (vocal, ~19:35–20:20, Pause 20 Min)
 - Wunsch (wichtig): **Frau Weber fragt jedes Wort selbst**, er liest nichts vor (« Wir arbeiten zusammen »).
 - Teil 1 Wörter ✓ (die Stimme nutzte zum Teil eigene Wörter: Wohnsitz, Formular, Termin, Meldebescheinigung, Umzug, Schalter, Einzugsdatum) · Teil 2 *angeben* + höflicher Imperativ ✓ · Teil 3 Text laut gelesen, Wörter (Feld, verlegen, geduldig, laut Gesetz), 6 Fragen ✓.
