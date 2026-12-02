@@ -6,6 +6,8 @@ Ausbildung, NRW. Erklärungen auf Französisch, Fachinhalte und Beispiele auf De
 **Grundregel für alles in diesem Repo:** nichts erfinden. Keine Paragraphen, Normen,
 Zahlen oder Quellen nennen, die nicht in ihren eigenen Unterlagen (PDFs im Repo) stehen.
 
+**JOURNAL — seit 02.12.2026, gilt für jedes Gespräch:** Alles, was Williams und Claude zusammen tun, wird in `journal/` festgehalten — Tag, Datum, Uhrzeit (Europe/Berlin), Thema, Ergebnis, Offenes. Prüfungen zusätzlich in `journal/examens.md`, Stundenpläne in `journal/emplois-du-temps.md`. Am Ende jedes Austauschs committen und pushen. Regeln: `journal/README.md`.
+
 ---
 
 ## Deutsch täglich — Neustart am 16.10.2026: das B1-Programm zweimal, sechs Tage die Woche, bis 20.05.2027
