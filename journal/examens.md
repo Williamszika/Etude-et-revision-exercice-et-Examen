@@ -2,6 +2,6 @@
 
 | Datum | Fach / Thema | Inhalt | Vorbereitung | Ergebnis |
 |---|---|---|---|---|
-| **Fr 15.01.2027** | Klausur | Gesundheitsförderung, Prävention, Beratung + ein Organsystem (noch offen) | Kurse kommen in Drive; Lernplan folgt | — |
+| **Fr 15.01.2027** (vorher 05.01.2027, verschoben) | Klausur | **Gesundheitsförderung, Prävention, Beratung + ein Organsystem** — welches Organsystem: noch unbekannt | Kurs-PDFs fehlen noch (am 02.12. im Drive gesucht: nichts Neues seit 20.11.). Sobald sie im Drive sind: lesen (cours-de-pflege), Zusammenfassung, Probeklausur, Lernplan bis 15.01. Im Repo verwandt: Gesundheitssystem, Impfungen, Prophylaxen | — |
 | **Do 01.04.2027** | Zwischenprüfung (Krankenhaus) | Pflegeplanung, Fallvorstellung, Prüfungsgespräch | `schulung-zwischenpruefung/` | — |
 | Do 03.12.2026 | Gruppenpräsentation (keine Note bekannt) | Dickdarm | Slides fertig | — |
