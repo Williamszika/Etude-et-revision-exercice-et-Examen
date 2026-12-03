@@ -28,6 +28,8 @@ Pause entre les parties : 30 minutes par défaut ; Williams dit chaque jour s'il
 
 ## Séances
 
+## 2026-12-03, 16:34 · Lektion 3 komplett in den Chat + Analyse (Start). Frau Weber fragt jedes Wort selbst.
+
 ## 2026-11-23 – 12-02 · Pflegekurse (Skill cours-de-pflege), parallel zu Deutsch täglich
 - **Demenz** (Bibliothek): Kap. 1–4 geübt. **Als Nächstes Kap. 5–8.**
 - **Pflege bei Fieber** (Einstieg + Fieberphasen/-senkung): Abschrift `Wissen/160-pflege-bei-fieber-abschrift.md`, PDFs in `PDFs-neu/`. Besprochen: Fieberphasen, Schüttelfrost, Blutkultur, Intertrigo, Paracetamol-Steckbrief (deutsche Quellen), Vitalzeichen. Hinweis: Fieberkrampf-Zahl 5 % vs. 3 % in den Unterlagen widersprüchlich.
