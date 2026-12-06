@@ -1,0 +1,7 @@
+# Historique — `document-general`
+
+Une ligne par utilisation du skill.
+
+| Date | Heure | Demande | Résultat | Détail |
+|---|---|---|---|---|
+| 06.12.2026 | 21:00 | Ranger le skill dans un dépôt | Skill copié + documenté | [journal](journal/2026-12.md) |
