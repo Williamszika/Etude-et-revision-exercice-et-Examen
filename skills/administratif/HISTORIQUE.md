@@ -5,3 +5,4 @@ Une ligne par utilisation du skill.
 | Date | Heure | Demande | Résultat | Détail |
 |---|---|---|---|---|
 | 06.12.2026 | 21:00 | Ranger le skill dans un dépôt | Skill copié + documenté | [journal](journal/2026-12.md) |
+| 06.12.2026 | 21:05 | Ajouter le journal au skill installé | Paquet `.skill` envoyé | [journal](journal/2026-12.md) |
