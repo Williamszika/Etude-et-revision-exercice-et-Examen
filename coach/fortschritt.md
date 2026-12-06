@@ -28,6 +28,59 @@ Pause entre les parties : 30 minutes par défaut ; Williams dit chaque jour s'il
 
 ## Séances
 
+## 2026-12-06, 05:20 · Lektion 4 komplett in den Chat + Analyse. Plan 6 Teile. Regel: nur « nicht korrekt », er korrigiert selbst.
+
+## 2026-12-03 abends · Lektion 3 im Sprachmodus: Teil 1–3 fait, Teil 4–6 offen. Neue Regel « nicht korrekt » (Selbstkorrektur, Hilfe erst nach mehreren Versuchen).
+
+## 2026-12-03, 16:34 · Lektion 3 komplett in den Chat + Analyse (Start). Frau Weber fragt jedes Wort selbst.
+
+## 2026-11-23 – 12-02 · Pflegekurse (Skill cours-de-pflege), parallel zu Deutsch täglich
+- **Demenz** (Bibliothek): Kap. 1–4 geübt. **Als Nächstes Kap. 5–8.**
+- **Pflege bei Fieber** (Einstieg + Fieberphasen/-senkung): Abschrift `Wissen/160-pflege-bei-fieber-abschrift.md`, PDFs in `PDFs-neu/`. Besprochen: Fieberphasen, Schüttelfrost, Blutkultur, Intertrigo, Paracetamol-Steckbrief (deutsche Quellen), Vitalzeichen. Hinweis: Fieberkrampf-Zahl 5 % vs. 3 % in den Unterlagen widersprüchlich.
+- **Hormonsystem** (Endokrinologie, pptx → PDF): `Wissen/161-hormonsystem-abschrift.md`. Teile 1–4, endokrin/exokrin/autokrin/parakrin, Gruppe B (Plakat). Hinweis: Folie 5 sagt „exokrine Drüsen geben Hormone ab“ – mit Dozentin klären.
+- **Verdauungssystem** (8 PDFs): `Wissen/162-verdauungssystem-abschrift.md`, `163-dickdarm-bilder-erklaert.md`, beschriftete Bilder in `Wissen/bilder-verdauung-dickdarm/`. Hinweise: PDF 1 S. 5 „Enzyme werden umgewandelt“ unklar; Leber-PDF hat stumme Abbildungen.
+- **Präsentation Dickdarm** (Gruppe, 03.12.): Slides-Artifact https://claude.ai/artifact/9DkwgZhBQVHTacfqNiVyJ6 – 12 Folien (Definition, Lage, Abschnitte, Merkmale, Valva, Rektum, Schleimhaut, Funktionen, Innervation, Pflege, Merke). Offen: Gruppennamen auf der Titelfolie.
+- **Klausur 15.01.2027**: Gesundheitsförderung, Prävention, Beratung + ein Organsystem — Organsystem noch offen; Lernplan, sobald bekannt.
+- Deutsch dabei: 18 echte Fehler ins Fehlerheft (02.12.).
+
+## 2026-12-02 abends · Lektion 2 Teil 1–3 ✓ (vocal, ~19:35–20:20, Pause 20 Min)
+- Wunsch (wichtig): **Frau Weber fragt jedes Wort selbst**, er liest nichts vor (« Wir arbeiten zusammen »).
+- Teil 1 Wörter ✓ (die Stimme nutzte zum Teil eigene Wörter: Wohnsitz, Formular, Termin, Meldebescheinigung, Umzug, Schalter, Einzugsdatum) · Teil 2 *angeben* + höflicher Imperativ ✓ · Teil 3 Text laut gelesen, Wörter (Feld, verlegen, geduldig, laut Gesetz), 6 Fragen ✓.
+- Stärken: liest flüssig · *Staatsangehörigkeiten, Personalausweise, Umzüge, Meldebescheinigungen* sofort · *Zuerst hat die Mitarbeiterin …* Position 2 sicher · *weil … nicht kannte* nach Korrektur.
+- Schwierigkeiten: Plural *-daten*, *-en* · *bitte* am Satzanfang · *zum/vom Bürgeramt* · Perfekt am Ende nach *weil* · *gezögert/gesorgt*, *kennen/können*, *Klingel/Klinge* · Genus das Foto/das Papier.
+- **Er beendet L2 hier: Teil 4–6 offen (Konnektoren, Training, Im Leben, Diktat, Übersetzung). Nächstes Mal: Lektion 3.**
+
+## 2026-12-02 · Übungen L1 Teil 1 noch einmal (vocal, morgens) · abends L2 Teil 1 vorbereitet
+- Wörter A/B/C wiederholt. Stärken: *verträgt* (Ä) und *Anamnesebogen* fehlerfrei buchstabiert, *der Empfang, die Empfänge* spontan, korrigiert sich selbst (*die Hausarztpraxis*).
+- Schwierigkeiten: Plural (*Ödeme, Schmerzmittel, Hausarztpraxen*) · Aussprache **Ö** und **Tachykardie** (weiter « Tarikadi ») · *Haushalt* statt *Hausarzt* · Buchstabieren *Versichertenkarte* (R fehlt) und *Allergien*.
+- 19:31: « Lektion 2 complet » → L2 erneut in den Chat (die Sprachstimme sieht die alte Nachricht nicht).
+
+## 2026-11-30 · Lektion 2 (Start) — 21:18 tippt « lektion 2 » → L2 noch einmal komplett in den Chat (die Sprachstimme fand Teil 1 nicht).
+
+## 2026-11-29/30 · Lektion 1 — nur Übungen ✓ (vocal, Übungsblatt mit 42 Aufgaben, Teile 1–5, Pausen 20/20/20 Min)
+- Aufwärmen Dann/Deshalb/Wenn/weil ✓ · Teil 1 Wörter ✓ · Teil 2 Position 2 ✓ · Teil 3 Satzklammer, Fragen, Te-Mo-Lo ✓ (fast fehlerfrei) · Teil 4 Deklination ✓ · Teil 5: **Diktat auf seinen Wunsch übersprungen**, Sprechen (letzter Dienst) ✓.
+- Stärken: Satzklammer und Fragen sicher · Te-Mo-Lo sofort · *mit meiner Kollegin, zu meinem Arzt, meinen Termin, mit meinem Kind* richtig · korrigiert sich selbst · *Versichertenkarte* jetzt gut ausgesprochen.
+- Schwierigkeiten: Subjekt fehlt nach *Wenn …,* / *Dann* (sagt « ist korrekt ») · Dativ fem. *der/meiner* bei *bei* und *geben* · *gehen/geben*, *fühlen/füllen* · Perfekt mit *sein* (*ist gelaufen*) · *warten auf* · **Aussprache *Ärztin* (« ersten ») und *Tachykardie* (« Tarikadi »)**.
+- Offen: Diktat L1-Übungen · Hausaufgabe 5 + 3 Sätze (Übung M) noch nicht geschickt.
+
+## 2026-11-25 · Lektion 1 komplett ✓ (vocal, ~19:20–22:30, 6 Teile, Pausen 20/20/30/20 Min)
+- Teile: 1 Wörter + *sich anmelden bei* ✓ · 2 *ausfüllen* + Satzklammer + Check ✓ · 3 Text, Nacherzählen, Hauptaussage, 6 Fragen ✓ · 4 Grammatik/Konnektoren + Training 1–8 ✓ · 5 Im Leben (Rollenspiel Empfang) + Aussprache ✓ · 6 Diktat (4 Sätze, buchstabiert), Übersetzung, Deklination Etappe 2 (mein/meinen/meinem/meiner) ✓
+- Stärken: Position 2 nach Zeitangabe meist sofort richtig · Satzklammer mit Modalverb und Perfekt · Ja/Nein- und W-Fragen · *zu* + Infinitiv (*auszufüllen, anzurufen*) neu verstanden, spontan *Ich brauche keine Pause zu machen* · korrigiert sich oft selbst · Geburtsdatum mit Jahreszahl richtig · Aussprache ch (ich/ach) gut nach Hinweis.
+- Schwierigkeiten: Verb auf Position 2 nach *Dann / Deshalb / Am Anfang* in freier Rede · Verb am Ende in Relativsatz · Genus (der Anamnesebogen, ihr Herz, das Schmerzmittel, eine Tachykardie) · *meiner* im Dativ fem. (4 Versuche) · Rechtschreibung *Versichertenkarte*, *verträgt* (Ä) · *schon/schön* · *dürfen/müssen*.
+- Offen: die 5 Sätze aus Teil 1 (Aufgabe) nicht geschickt.
+- Nächstes Mal (sein Wunsch): **Lektion 1 nur Übungen wiederholen**; Deklination Etappe 3 (dein/deinen/deinem). 23:00 tippt er « lektion 2 » → L2 komplett + Analyse geschickt.
+
+## 2026-11-24/25 · Lektion 10 · Vorbereitung (vocal, ~23:50–00:04)
+- Wunsch: Lektion in **kleine Teile** schneiden, er bereitet jeden Teil allein vor und kommt dann zum Üben. Für L10 sechs Teile: 1 Wörter 7–17 + *sich auskennen* · 2 Verb des Tages + Modalverben · 3 Text + Fragen · 4 Grammatik + Konnektoren des Textes · 5 Im Leben + Aussprache · 6 Diktat, Übersetzung, Deklination.
+- Stelle: L10 **Teil 1 (Wörter ab *die Abzweigung*)**, er bereitet vor.
+- Schwierigkeiten: Verb am Ende im *dass*-Satz (*dass du mir sagen*) · Subjekt fehlt nach *wenn*-Satz (*rufe dich an*, schon am 02.11. gleich).
+- 25.11., 00:04: tippt « lektion 1 » → Lektion 1 komplett + Analyse geschickt; er will morgen mit Lektion 1 (neu, gründlich) anfangen.
+
+## 2026-11-24 · Lektion 10 · Teil 1 Wortschatz begonnen (vocal)
+- Stelle: **Teil 1 (Vokabeln), ab *die Abzweigung*** — dort geht es weiter.
+- Lektion 10 am 24.11. abends noch einmal komplett in den Chat gestellt (`coach/lektion_komplett.py 10 a` / `b`).
+- Offen: L10 Teil 1 Rest · Teil 2–4 · Deklination Stufe 2 (Possessivartikel). Neu seit 24.11.: L12 (`2026-11-24.json`), L11 offen.
+
 ## 2026-11-23 · frei sprechen + 1. Deklination (vocal, ~04:00) · danach Wunsch: Lektion 10
 - Inhalt: Einsatz beendet, Schule (Thema Demenz), Rollenspiel Dozent « Wie war Ihr Einsatz? », Deklination der/den/dem (Akk./Dativ, zum/zur, helfen + Dativ).
 - Stärken: Fachwissen Demenz (vaskulär / Alzheimer, Validation) ; *Ich gebe dem Patienten das Medikament* sofort richtig ; Verb am Ende nach *wie man*.
