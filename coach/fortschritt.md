@@ -28,6 +28,10 @@ Pause entre les parties : 30 minutes par défaut ; Williams dit chaque jour s'il
 
 ## Séances
 
+## 2026-12-06, 05:20 · Lektion 4 komplett in den Chat + Analyse. Plan 6 Teile. Regel: nur « nicht korrekt », er korrigiert selbst.
+
+## 2026-12-03 abends · Lektion 3 im Sprachmodus: Teil 1–3 fait, Teil 4–6 offen. Neue Regel « nicht korrekt » (Selbstkorrektur, Hilfe erst nach mehreren Versuchen).
+
 ## 2026-12-03, 16:34 · Lektion 3 komplett in den Chat + Analyse (Start). Frau Weber fragt jedes Wort selbst.
 
 ## 2026-11-23 – 12-02 · Pflegekurse (Skill cours-de-pflege), parallel zu Deutsch täglich
