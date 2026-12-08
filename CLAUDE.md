@@ -8,6 +8,8 @@ Zahlen oder Quellen nennen, die nicht in ihren eigenen Unterlagen (PDFs im Repo)
 
 **JOURNAL — seit 02.12.2026, gilt für jedes Gespräch:** Alles, was Williams und Claude zusammen tun, wird in `journal/` festgehalten — Tag, Datum, Uhrzeit (Europe/Berlin), Thema, Ergebnis, Offenes. Prüfungen zusätzlich in `journal/examens.md`, Stundenpläne in `journal/emplois-du-temps.md`. Am Ende jedes Austauschs committen und pushen. Regeln: `journal/README.md`.
 
+**PESR-FORMAT — seit 07.12.2026, für jedes Pflegeproblem in Übungen, Fällen und Planungen:** P · E · S · R als Punkte, dann EIN Satz „[P] …, weil [E] … Das zeigt sich daran, dass [S] … Er/Sie kann [R] …“, dann Ziel; potenziell = keine Symptome, sondern Risikofaktoren. Details: `ressources/pesr-format.md`.
+
 ---
 
 ## Deutsch täglich — Neustart am 16.10.2026: das B1-Programm zweimal, sechs Tage die Woche, bis 20.05.2027
