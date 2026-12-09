@@ -28,6 +28,8 @@ Pause entre les parties : 30 minutes par défaut ; Williams dit chaque jour s'il
 
 ## Séances
 
+## 2026-12-09 · Lektion 4 Teil 1–3 fait (Teil 3 nachmittags), Teil 4 läuft (16:32), Teil 5–6 offen. À revoir : Aussprache *Schüttelfrost*, *nichts*. Wunsch: Possessivartikel (mein/dein/sein/ihr) + Deklination in den nächsten Lektionen üben.
+
 ## 2026-12-06, 05:20 · Lektion 4 komplett in den Chat + Analyse. Plan 6 Teile. Regel: nur « nicht korrekt », er korrigiert selbst.
 
 ## 2026-12-03 abends · Lektion 3 im Sprachmodus: Teil 1–3 fait, Teil 4–6 offen. Neue Regel « nicht korrekt » (Selbstkorrektur, Hilfe erst nach mehreren Versuchen).

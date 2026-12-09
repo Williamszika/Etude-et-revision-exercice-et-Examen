@@ -6,3 +6,5 @@ Une ligne par utilisation du skill.
 |---|---|---|---|---|
 | 06.12.2026 | 21:00 | Ranger le skill dans un dépôt | Skill copié + documenté | [journal](journal/2026-12.md) |
 | 06.12.2026 | 21:05 | Ajouter le journal au skill installé | Paquet `.skill` envoyé | [journal](journal/2026-12.md) |
+| 09.12.2026 | 07:34 | Arbeitsauftrag Hormonhaushalt (11 PDF) | 7 groupes répondus + tableau | [journal](journal/2026-12.md) |
+| 09.12.2026 | 09:50 | Plakat somatotrope Achse : tout expliquer | Explication complète dans le chat | [journal](journal/2026-12.md) |
