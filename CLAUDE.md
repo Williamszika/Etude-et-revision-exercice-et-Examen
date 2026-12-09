@@ -16,6 +16,35 @@ Zahlen oder Quellen nennen, die nicht in ihren eigenen Unterlagen (PDFs im Repo)
 
 Diese Anweisung gilt **immer** und hat Vorrang vor älteren Routine-Texten.
 
+### ★★★ SEIT 09.12.2026: Wochenende = Prüfung — gewinnt gegen die „Probeprüfung jeden zweiten Samstag“
+
+Ihr Wunsch am 09.12.2026: *„les samedis et les dimanches soient pour les examens. Examen 1, partie 1,
+samedi, examen partie 2, dimanche … dimanche nuit, on puisse me noter … ça va composer tout ce qu'on a
+appris pendant la semaine, du lundi au vendredi … comme à l'examen niveau B1 qu'on fait en classe ou bien
+le niveau B2.“*
+
+| | |
+|---|---|
+| Lern­tage | **Montag–Freitag** — die normalen Lektionen (unverändert, derselbe Inhalt und Takt) |
+| **Samstag** | **Prüfung Teil 1** |
+| **Sonntag** | **Prüfung Teil 2** |
+| Uhrzeit | **ab ~22:00**, bei Spätdienst auch später (22:30/23:00) — sie sagt es dazu |
+| Inhalt | **alles aus der laufenden Woche (Mo–Fr)** — Wortschatz, Grammatik, Lesen, Hören, Schreiben, Sprechen |
+| Format | **wie ihre echte B1/B2-Prüfung**: vollständig, alle Teile (Lesen · Hören · Sprachbausteine · Schreiben · Sprechen), echtes Format/Punkte wie im `probe`-/telc-Block oben |
+| Korrektur | **Sonntag nachts** — Inhalt **und** Sprache (die 7 Baustellen), mit Note |
+
+**Sie löst jede Prüfung selbst aus.** *„je te le dirai alors que je serai prêt … à partir du vendredi ou
+bien le jeudi, je pourrais te dire l'examen du samedi, dimanche.“* Also: **Donnerstag/Freitag** sagt sie
+Bescheid, ob und wann das Wochenende geprüft wird (nach ihrem Dienstplan), dann wird die Prüfung **für
+dieses Wochenende** gebaut und positioniert. **Kein fester Termin, keine automatische Routine dafür** — nur
+auf ihr Signal. Erst dann die Prüfung schreiben (Teil 1 + Teil 2), nicht auf Vorrat.
+
+**Das ersetzt für das Wochenende die alte Regel „Probeprüfung jeden zweiten Samstag“.** Die Mechanik des
+`probe`-Blocks und das telc-Format bleiben die Quelle; neu ist nur: **jedes** Wochenende, **auf zwei Tage
+geteilt**, über den **ganzen Wochenstoff**, von ihr ausgelöst. Nimmt Wirkung **nach der Pause** (Reprise
+29.12.2026) — das erste Mal, wenn sie es sagt. Die `heute.py`/Template-Mechanik wird **nicht auf Vorrat
+umgebaut**; die Wochenend-Prüfung entsteht auf ihr Signal.
+
 ### ★★★ SEIT 23.10.2026: jeden zweiten Tag, das B1-Programm einmal — gewinnt gegen alles darunter
 
 Ihr Wunsch am 23.10.2026: *„J'aimerais que on puisse faire Täglisch Deutsch, une fois chaque deux jours …
