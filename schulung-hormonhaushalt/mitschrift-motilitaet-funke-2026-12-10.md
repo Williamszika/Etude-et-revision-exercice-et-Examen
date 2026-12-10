@@ -13,6 +13,8 @@ Diktat (bereinigt aus der Sprachaufnahme):
    - die vermehrte Ausschüttung von Bauchspeichelsaft ins Duodenum.
 8. Gleichzeitig wird die Sekretion und die Motilität des Magens gehemmt.
 9. Die enzymatische Aufspaltung und die Resorption (Aufnahme) der Nährstoffe im Duodenum beginnt.
+10. Der nährstoffarme jejunale Chymus ist das Signal für die erneute Ausschüttung von Gastrin, was den Magen in der Sekretionsleistung und Motilität stimuliert.
+11. Der nächste Bolus wird ins Duodenum ausgeschüttet. Das wiederholt sich, bis der Magen leer ist.
 
 Mündlich dazu:
 - Magensäure pH ≈ 1; Duodenum schützt sich mit Schleim und Bicarbonat (Becherzellen).
@@ -20,3 +22,8 @@ Mündlich dazu:
 - Hormone = Steuerung (Beweglichkeit, Ausschüttung), NICHT die Verdauung selbst; die Enzyme stecken im Pankreassaft / Gallensaft.
 - Sehr fettiges Essen: bis zu 7 Stunden, bis der Magen alles ans Duodenum abgegeben hat.
 - Kaugummi: Säure ohne Nahrung → bei manchen Oberbauchschmerzen, Völlegefühl.
+- Überernährung (Europa, USA): ständiges Nährstoffangebot, überschüssige Glucose wird zu Fett.
+- Ohne Gallenblase: Leber bildet weiter Galle (fließt über den Hauptgallengang ins Duodenum); nur sehr fettige, große Mahlzeiten → Verdauungsprobleme, Fettstuhl (Steatorrhö).
+- Feiertage (Ostern, Weihnachten): häufige Einweisungen wegen Gallenkolik.
+- Darmentzündung: schnellere Passage → Nährstoffe gehen verloren.
+- Morgens lauwarmes Wasser oder Kaffee → Massenperistaltik → Stuhlgang. Nachts Parasympathikus aktiv, Stuhl wird eingedickt.
