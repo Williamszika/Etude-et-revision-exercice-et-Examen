@@ -26,3 +26,9 @@
 - Bewohnerin glaubte täglich, jemand habe mit ihrer Bankkarte Geld abgehoben, suchte ein Handy, um die Polizei zu rufen – Erklären half nicht.
 
 \* In der Aufnahme „DMKP“ – gemeint ist wahrscheinlich das **DNQP** (Deutsches Netzwerk für Qualitätsentwicklung in der Pflege), Herausgeber der Expertenstandards.
+
+## Arbeitsauftrag Fall Frau Braun (ca. 12:19)
+- Fall „Der typische Alltag“ (Frau Braun, 84 J.) – auch Frau Heckmann arbeitet damit.
+- Analyse nach 3 Fragen: **Was beobachten Sie? (gut aufpassen) · Was bewerten Sie? · Welche Fragen stellen sich?**
+- Zeit: statt 30 nur ca. **20 Minuten**, weil die Klasse den Fall kennt.
+- Lösung: `Fall-Frau-Braun-bearbeitet.pdf` (Seite 2 unten) und `Zusammenfassung-Herausforderndes-Verhalten.pdf` Seite 2.
