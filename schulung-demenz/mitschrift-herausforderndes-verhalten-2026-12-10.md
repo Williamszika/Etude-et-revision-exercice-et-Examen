@@ -58,3 +58,8 @@
 4. **Sichtbares (wahrnehmbares) Verhalten**: z. B. rufen, schreien, „nerven“. Die Lehrerin sagt dazu: Es geht nicht nur um Sichtbares, gemeint ist **wahrnehmbares** Verhalten, also auch verbales.
 
 \* „proximal“ hat die Lehrerin nicht gesagt; so heißen die situativen Faktoren in der Literatur zum NDB-Modell.
+
+## Pause und Gruppenarbeit (ca. 13:05)
+- Keine Fragen zum Modell. **Pause**, Treffen um **13:30**\* („halb“; in der Aufnahme auch „3:30“).
+- 13 Personen → **4 Gruppen** à 3–4.
+- **Auftrag:** den Fall Frau Braun **noch einmal analysieren, diesmal mit dem NDB-Modell**. Danach werden die Analysen besprochen, dann ist das Thema fertig.
