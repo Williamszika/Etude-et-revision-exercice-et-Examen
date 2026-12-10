@@ -32,3 +32,29 @@
 - Analyse nach 3 Fragen: **Was beobachten Sie? (gut aufpassen) · Was bewerten Sie? · Welche Fragen stellen sich?**
 - Zeit: statt 30 nur ca. **20 Minuten**, weil die Klasse den Fall kennt.
 - Lösung: `Fall-Frau-Braun-bearbeitet.pdf` (Seite 2 unten) und `Zusammenfassung-Herausforderndes-Verhalten.pdf` Seite 2.
+
+## Besprechung Frau Braun (ca. 13:00)
+- **Beobachtung = objektiv**, Bewertung = subjektive Einschätzung. „Frau Braun ist aggressiv“ hilft nicht weiter, denn dann „ist sie aggressiv und bleibt aggressiv“. Die Beobachtung (*zieht die Hand zurück*) lässt fragen: **Warum?** Was ist neu passiert?
+- „Patient verweigert die Pflege“ in der Doku = oft eine **Entschuldigung**. Die Lehrerin dazu: Wenn das bei einem Drittel der Leute steht, liegt es vielleicht an der Pflegekraft.
+- **Wer empfindet das Verhalten als herausfordernd?** Die Pflegekraft in dem Moment.
+- **Warum verhält sich Frau Braun so?** (Klasse)
+  - Ihre Routine ist schiefgelaufen. Sie hat es mehrmals gezeigt, aber Sabine hat nicht beobachtet.
+  - Die Frage nach der **Tochter** kann sie in **Trauer** zurückgeworfen haben (kein Kind, unerfüllter Kinderwunsch), und dann war alles zu viel.
+- **Kernaussage:** Frau Braun kann ihre Bedürfnisse, Probleme und Wünsche **nicht mehr über Sprache** mitteilen, sie zeigt sie **über Verhalten**. Die Sprache geht bei Demenz oft verloren, **Gefühle und Bedürfnisse bleiben erhalten**.
+- Vergleich mit **Kindern**: Gefühle mit Worten zu äußern, lernen wir erst beim Heranwachsen. Ein Kind weint oder stampft mit dem Fuß auf, deshalb braucht es Interpretation.
+- Verhalten wird geprägt von **der Person** (wer sie ist, Erfahrungen), **der Situation** und **uns als Umwelt** (wie wir auf den Menschen zugehen).
+
+## NDB-Modell (Need-Driven Dementia-Compromised Behavior Model)
+- Auf Deutsch: **bedürfnisorientiertes, durch Demenz beeinflusstes Verhaltensmodell**. „Need-driven“ heißt, dass Bedürfnisse dahinterstehen.
+- Ziel: weg vom bloßen Interpretieren und das Verhalten **sortiert** anschauen.
+1. **Hintergrundfaktoren**, dafür braucht man die **Biografie**: Persönlichkeit, Werte, Lebensgewohnheiten, Ursache des jetzigen Zustands (Demenz, sonstige Gesundheit).
+   → Frau Braun: Lehrerin, festes Morgenritual, legt Wert auf Eigenständigkeit.
+2. **Situative (proximale\*) Faktoren**, also was gerade passiert:
+   - **physisch**: Schmerz, Hunger, Durst
+   - **psychisch**: Angst, Überforderung
+   - **sozial**: Beziehung (kenne ich dich oder nicht?)
+   - **Umfeld/Umgebung**: Unruhe, Wuseligkeit (Notfall, wenig Personal), dann „drehen“ Menschen mit Demenz schnell durch.
+3. **Unerfülltes Bedürfnis**: Sicherheit und Orientierung · Selbstbestimmung und Kontrolle · Nähe und Zuwendung · Sinn und Beschäftigung (lässt sich erweitern).
+4. **Sichtbares (wahrnehmbares) Verhalten**: z. B. rufen, schreien, „nerven“. Die Lehrerin sagt dazu: Es geht nicht nur um Sichtbares, gemeint ist **wahrnehmbares** Verhalten, also auch verbales.
+
+\* „proximal“ hat die Lehrerin nicht gesagt; so heißen die situativen Faktoren in der Literatur zum NDB-Modell.
