@@ -22,6 +22,24 @@ Trois parties :
 
 ---
 
+## 10b. Après le cours : la Prüfungsrunde (sa demande du 11.12.2026)
+
+D'abord on travaille le cours (parties, mots, images). **Quand le cours est fini**, la Prüfungsrunde se fait toujours, dans cet ordre, une étape à la fois. Il répond (à l'écrit ou à l'oral), Frau Weber corrige le fond puis l'allemand, et ensuite seulement on passe à l'étape suivante.
+
+1. **Questions type examen** sur le thème étudié : 6–8 questions, avec un Operator chacune (Nennen → Beschreiben → Erläutern → Begründen → Beurteilen), de l'AFB I à l'AFB III. Points indiqués, comme dans une Klausur.
+2. **Fallbeispiel** : une situation de la station sur le thème, réaliste (âge, diagnostic, Vitalwerte, ce que dit le patient), puis les Leitfragen (`pdf-cours.md` 5b C).
+3. **Problème à résoudre** : dans le cas, il trouve lui-même les Pflegeprobleme (un actuel et un potentiel au moins) et dit lequel passe en premier, et pourquoi.
+4. **Pflegeplanung complète**, pour chaque problème :
+   - **PESR** au format de SKILL.md (P, E, S, R, puis la phrase ; pour un problème potentiel, les facteurs de risque) ;
+   - **Ziel** formulé **SMART** (spezifisch, messbar, akzeptiert, realistisch, terminiert), par exemple « Herr M. trinkt bis 18 Uhr 1,5 l. » ; vérifier les 5 lettres une par une ;
+   - **Maßnahmen** : wer, was, wann, wie oft, avec une **Begründung** pour chacune ;
+   - **Evaluation** : comment et quand on vérifie que le Ziel est atteint.
+5. **Correction et note** : une Musterlösung pour chaque étape, des points sur le total, puis 3 lignes de bilan (acquis, à revoir, mots nouveaux). Ses erreurs reviennent au début de la séance suivante.
+
+Ne rien inventer hors du cours : aucun médicament ni dosage absent du PDF. Une valeur ajoutée est marquée « 💡 Ergänzung ». Il peut demander une seule étape (« juste le Fallbeispiel ») : on fait alors cette étape seule.
+
+---
+
 ## 11. Examens : thèmes et simulations
 
 ### Ce qui existe déjà dans le dépôt

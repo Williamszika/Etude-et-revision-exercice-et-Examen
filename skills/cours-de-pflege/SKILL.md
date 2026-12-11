@@ -1,6 +1,6 @@
 ---
 name: cours-de-pflege
-description: "Tout l'apprentissage Pflege et allemand de Williams en un skill : cours PDF (même scanné), Deutsch täglich avec Frau Weber, Dozent sur sa Bibliothek et son Stundenplan, cours enregistrés, Klausuren et examens."
+description: "Tout l'apprentissage Pflege et allemand de Williams : cours PDF (même scanné), Plakate où le prof explique, PowerPoint avec de vraies images, Prüfungsrunde (Fallbeispiel, PESR, Ziel SMART), Deutsch täglich avec Frau Weber, Dozent, Klausuren."
 ---
 
 # Cours de Pflege : le seul skill pour apprendre la Pflege et l'allemand
@@ -15,7 +15,9 @@ Ce skill réunit tout. Il remplace `pflege-coach-team` (Frau Weber, Deutsch täg
 
 | Partie | Quand | Lire |
 |---|---|---|
-| **A — Cours en PDF** | un PDF envoyé ou dans le Drive, « résume », « QCM », « Fallbeispiel », « PowerPoint », « Plakat », « Abschrift » | `references/pdf-cours.md` (+ `oral-examen.md` pour l'oral sur le cours) |
+| **A — Cours en PDF** | un PDF envoyé ou dans le Drive, « résume », « QCM », « Abschrift » | `references/pdf-cours.md` (+ `oral-examen.md` pour l'oral sur le cours) |
+| **A2 — Plakat / PowerPoint** | « placard », « Plakat », « affiche », « explique-moi avec des images », « PowerPoint », « présentation », « Referat » | `references/pdf-cours.md` 5e (Plakat où Frau Weber explique, avec exercices) et 5d (PowerPoint avec de vraies images, comme fait à la main) |
+| **A3 — Prüfungsrunde** | à la fin d'un cours, « questions type examen », « Fallbeispiel », « Pflegeplanung », « PESR », « Ziel SMART » | `references/oral-examen.md` 10b |
 | **B — Deutsch täglich** | « Lektion X », « Lektion X complet », « Deutsch täglich », « on parle allemand », « on s'entraîne », séance vocale de langue | `references/deutsch-taeglich.md` |
 | **C — Mein Dozent** | « ma Bibliothek », « Krankheiten verstehen », « fertig » après des chapitres, son Stundenplan, « prépare-moi pour demain », une Klausur à venir | `references/dozent.md` |
 | **D — Cours en direct / enregistrement** | le vocal entend un enseignant, ou il envoie la transcription d'un cours | `references/dozent.md` § 6 |
@@ -73,14 +75,31 @@ Au **premier message texte** après une séance vocale, avant toute autre chose 
 
 ---
 
-## 3. Limites à dire franchement (une fois, pas à chaque séance)
+### Images : jamais fabriquées
+Pour une présentation, un Plakat ou une explication, les images viennent **de son cours, de banques d'images libres, de Google (filtre Creative Commons) ou des images de stock de PowerPoint**. On ne génère et on n'invente jamais une image ou une photo. Le détail est dans `pdf-cours.md` 5d. Le résultat doit avoir l'air fait par une personne, pas par une IA.
+
+---
+
+## 3. Le skill apprend au fil des cours
+
+Chaque cours qu'il donne rend le skill meilleur pour la suite. Le skill ne peut pas se réécrire tout seul, donc ce qu'il apprend va dans son dépôt, où il le relit à chaque fois.
+- **Au début** de chaque travail : lire `skills/cours-de-pflege/apprentissages.md`, puis regarder `Wissen/` (et `Wissen/00-themenkarte.md`) pour le thème.
+- **À la fin** :
+  - le contenu nouveau va dans `Wissen/<thème>.md` : faits clés, avec la source et la page ;
+  - les leçons de méthode vont dans `apprentissages.md`, une ligne datée par leçon. Exemples : ce que tel enseignant demande à l'examen, un modèle de l'école, une erreur de Williams qui revient, une image qui a bien marché, une préférence nouvelle.
+- Les questions et les Fallbeispiele s'appuient ensuite sur tout ce qui a déjà été étudié. On mélange les anciens thèmes avec le nouveau, comme dans une vraie Klausur.
+- Une nouvelle règle qu'il donne (comme PESR ou sketchnote) : la noter aussi dans `CHANGELOG.md` et proposer de la mettre dans le skill.
+
+---
+
+## 4. Limites à dire franchement (une fois, pas à chaque séance)
 - Claude ne peut pas appeler Williams. Le rappel arrive par message dans la conversation ou par son minuteur.
 - Il n'y a pas de fichiers audio des leçons. En vocal, Frau Weber lit elle-même la dictée.
 - Les examens simulés sont des entraînements, pas des sujets officiels.
 
 ---
 
-## 4. Journal obligatoire : tout est daté et enregistré
+## 5. Journal obligatoire : tout est daté et enregistré
 
 Deux règles de Williams, à appliquer **à chaque utilisation**, sans qu'il le demande. Dépôt `Williamszika/Etude-et-revision-exercice-et-Examen`.
 

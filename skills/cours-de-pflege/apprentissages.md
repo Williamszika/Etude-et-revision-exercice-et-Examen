@@ -1,0 +1,17 @@
+# Ce que le skill `cours-de-pflege` a appris
+
+Le skill lit ce fichier au début de chaque travail et y ajoute une ligne datée à la fin.
+Ce qu'on y met : ce que demandent les enseignants, les modèles de l'école, les erreurs qui reviennent, ce qui a bien marché.
+Le contenu des cours va dans `Wissen/`.
+
+## Méthode et préférences
+- **07.12.2026** — Chaque Pflegeproblem au format PESR (`ressources/pesr-format.md`).
+- **10.12.2026** — Plakate et Erklärungen en style sketchnote (`ressources/plakat-stil.md`).
+- **10.12.2026** — Transcription d'un cours : s'appuyer sur ce que dit l'enseignant(e), puis faire un résumé complet.
+- **11.12.2026** — Présentations : de vraies images (cours, banques libres, Google CC, stock PowerPoint), jamais générées ; résultat « fait à la main ».
+- **11.12.2026** — Plakat = Frau Weber explique (bulles B1, mots de liaison, exercices « Jetzt du! »).
+- **11.12.2026** — Après chaque cours : Prüfungsrunde (questions type examen, Fallbeispiel, problème, PESR, Ziel SMART, Maßnahmen, Evaluation).
+- **11.12.2026** — Un PDF du Drive qui paraît « vide » est un scan : le télécharger et le lire avec les yeux.
+
+## Enseignants et examens
+- Klausur 15.01.2027 (date déplacée du 05.01) : Prävention/Beratung + un Organsystem déjà étudié, choisi par le Dozent (voir `journal/examens.md`).

@@ -11,7 +11,7 @@ Référence de la Partie A du skill. Les sections 10 (oral) et 11 (examen) sont 
 | 4 Oral | il explique, on l'interroge, mini-examen | `oral-examen.md` § 10 |
 | 5 Examen | thèmes probables, simulations écrit / oral / pratique | `oral-examen.md` § 11 |
 
-**Ordre par défaut pour un nouveau PDF de cours** : 1 lire avec les yeux et livrer l'Abschrift (1b) → 1c découper en parties et lui donner la première à étudier → travailler chaque partie ensemble quand il revient → à la fin seulement, résumé Kompakt et Lernpaket.
+**Ordre par défaut pour un nouveau PDF de cours** : 1 lire avec les yeux et livrer l'Abschrift (1b) → 1c découper en parties et lui donner la première à étudier → travailler chaque partie ensemble quand il revient → à la fin, résumé Kompakt → **Prüfungsrunde** (`oral-examen.md` 10b : questions type examen, Fallbeispiel, problème, PESR, Ziel SMART). Plakat (5e) et Präsentation (5d) sur demande.
 
 Si l'utilisateur demande une seule étape (« juste le résumé », « nur QCM »), fais seulement celle-là, mais la lecture avec les yeux (1b) reste obligatoire. Après chaque étape, propose la suivante en une ligne.
 
@@ -403,50 +403,69 @@ Ne pas faire : dégradés (surtout violets), ombres et lueurs, emojis, une icôn
 
 Si l'école demande d'indiquer les aides utilisées, le rappeler en une ligne dans le chat. Ne jamais écrire dans le fichier qu'il a été fait sans aide.
 
-### Images
-- **Sources libres uniquement** : Wikimedia Commons, Servier Medical Art (CC BY), OpenStax (CC BY), Openverse, Pexels, Unsplash, Pixabay. Une recherche Google sert à trouver, jamais à prendre une image au hasard : seulement avec le filtre de licence Creative Commons, et en vérifiant la licence sur la page d'origine.
-- Chercher en allemand **et** en anglais (« Dekubitus Stadien », « pressure ulcer stages »).
-- Pour chaque image, noter **auteur, licence, lien** → slide « Bildquellen ». Images du PDF du cours : « Quelle: Kursunterlagen ».
-- Vérifier que l'image est **médicalement juste** et correspond au texte de la slide. Pas de patient reconnaissable, pas de logo, pas de filigrane.
+### Images : de vraies images trouvées, jamais fabriquées (sa demande du 11.12.2026)
+Il veut une présentation **comme une personne l'a faite dans PowerPoint** : des images prises dans des banques d'images, dans PowerPoint ou sur Google, et **pas d'images inventées ou générées par une IA**.
+1. **Les images de son cours d'abord** : figures du PDF déjà capturées dans `bilder/` (1b). Source : « Quelle: Kursunterlagen, S. X ».
+2. **Banques d'images libres** : Wikimedia Commons, Servier Medical Art (dessins médicaux, CC BY), OpenStax Anatomy & Physiology (CC BY), Openverse, Pexels, Unsplash, Pixabay.
+3. **Google Images** : seulement avec le filtre de licence Creative Commons, et en vérifiant la licence sur la page d'origine avant de prendre l'image.
+4. Chercher en allemand **et** en anglais (« Dekubitus Stadien », « pressure ulcer stages »). Prendre l'image qui montre **exactement** ce que dit la slide.
+5. **Télécharger** : d'abord depuis l'espace de travail. Si le réseau refuse, passer par son navigateur (Claude in Chrome) pour enregistrer l'image dans un dossier connecté de son ordinateur, puis la reprendre avec les outils de l'appareil (`device_stage_files`).
+6. **Plan B, sans jamais fabriquer une fausse photo** :
+   - pour un schéma simple (cycle, déroulé), le **redessiner proprement** comme le ferait un élève avec les formes de PowerPoint (SmartArt, flèches, zones de texte) ;
+   - sinon, laisser un cadre « Bild einfügen » avec le mot-clé de recherche et le lien de l'image choisie. Il peut aussi l'ajouter lui-même avec **PowerPoint → Einfügen → Bilder → Stockbilder** (images de stock d'Office, libres pour PowerPoint). Le dire clairement dans le message final.
+- Pour chaque image : **auteur, licence, lien** → slide « Bildquellen » (petite légende sous l'image si l'école le demande).
+- Vérifier que l'image est **médicalement juste**. Pas de patient reconnaissable, pas de logo, pas de filigrane, pas de photo d'une personne connue.
 - Une image par slide, bonne résolution, jamais déformée (proportions gardées), recadrée proprement.
-- Si le téléchargement est impossible depuis l'espace de travail : essayer par le navigateur ; sinon dessiner le schéma soi-même (SVG → PNG), ou laisser un cadre « Bild einfügen » avec le mot-clé et le lien, et **le dire** dans le message final.
+
+### Ce qui fait « fait par un humain »
+- Le texte est celui d'un **Azubi qui présente** : des mots-clés sur la slide, les phrases complètes dans les notes de l'orateur.
+- Mises en page standard d'Office (« Titel und Inhalt », « Bild mit Beschriftung », « Vergleich »), un thème sobre, des titres normaux (« Ursachen », « Pflegemaßnahmen »).
+- Un **Fallbeispiel** tiré de la station, un tableau simple quand on compare, une slide « Quellen ».
+- Rien de tout ça : dégradés, icônes partout, emojis, slogans, symétrie parfaite partout, images d'IA.
 
 ### Contrôle visuel obligatoire
 Convertis le .pptx en images (LibreOffice → PDF → PNG) et regarde **chaque slide** : texte qui déborde, contraste, alignement, image floue. Corrige avant de livrer.
 
 ---
 
-## 5e. Plakat : l'affiche explicative détaillée (« placard »)
+## 5e. Plakat : l'affiche où le prof t'explique (« placard »)
 
-Une page **A3 portrait** (A4 si demandé) sur **un seul thème**, lisible à 1–2 m, qui explique en détail par l'image.
+Une page **A3 portrait** (A4 si demandé), sur **un seul thème**. Ce n'est pas une affiche décorative : c'est **Frau Weber qui explique le cours sur une page**. Avec les images et ses explications, il comprend le thème. Ensuite, il s'entraîne sur la même page.
+
+### Style : sketchnote (règle du 10.12.2026)
+Comme ses exemples Instagram : titre gras en capitales, sections numérotées dans des pastilles de couleur, écriture manuscrite, surlignage, petits tableaux, encadrés « Merke » et « Tipp ». Référence : `ressources/plakat-stil.md`, `ressources/plakat-stil-beispiele/` et `ressources/plakat-stil-sketch.py` dans le dépôt (les lire et s'en servir s'il est accessible).
 
 ### Choisir le type
 | Thème | Type de Plakat |
 |---|---|
-| organe, système | **anatomie légendée** : grand dessin, légendes numérotées, fonction de chaque partie |
-| maladie | **Krankheitsbild** : Definition, Ursachen, Symptome, Diagnostik, Therapie, Pflege, Komplikationen autour d'un schéma central |
-| soin, technique | **Ablauf** : étapes numérotées avec le pourquoi de chaque étape |
+| organe, système | **anatomie légendée** : grande image, légendes numérotées, fonction de chaque partie |
+| maladie | **Krankheitsbild** : Definition → Ursachen → Symptome → Diagnostik → Therapie → Pflege → Komplikationen, autour d'une image centrale |
+| soin, technique | **Ablauf** : étapes numérotées, avec le *warum* de chaque étape |
 | deux notions proches | **Vergleich** : deux colonnes, mêmes critères |
 | urgence | **Notfall-Schema** : erkennen → handeln → melden |
 
-### Construction
-- **Titre** très gros en haut (le thème, en allemand).
-- **Image ou schéma central** : 40–50 % de la page.
-- **4 à 6 blocs** autour, reliés au centre par des lignes, flèches ou numéros.
-- Chaque bloc : un titre + **3 à 6 lignes courtes avec les chiffres et critères du cours** (c'est ici que va le détail).
-- Une bande **« Merke »** ou **« Achtung »** pour le point d'examen ou le danger.
-- Pied de page : Quellen et Bildquellen, nom, date.
+### Ce que contient chaque Plakat
+1. **Titre** très gros (le thème en allemand) et une phrase « Darum geht's ».
+2. **Une vraie image** au centre (40–50 % de la page) : image du cours ou d'une banque d'images libre, comme en 5d. Jamais une image inventée.
+3. **4 à 6 blocs numérotés** autour, reliés à l'image par des flèches ou des numéros. Chaque bloc contient :
+   - les **faits du cours** (chiffres, critères), en 3–6 lignes courtes ;
+   - une **bulle « Frau Weber erklärt: »** de 1 à 3 phrases simples en B1 qui disent le *warum*, avec des **mots de liaison** en couleur (*weil, deshalb, dadurch, wenn … dann, zuerst, danach, zum Schluss*) ;
+   - les Fachbegriffe difficiles glosés en français, entre parenthèses et en petit.
+4. Un fil qui relie les blocs : des **flèches avec un mot de liaison** dessus (« führt zu », « deshalb », « danach »), pour qu'il voie comment tout s'enchaîne.
+5. Un encadré **« Merke »** (le point d'examen) et un encadré **« Achtung »** (le danger ou le piège).
+6. Un encadré **« Jetzt du! »** avec 3 à 5 petits exercices sur l'affiche : un Lückentext avec les mots de liaison, une Zuordnung image ↔ mot, une question « Erklären Sie … » et une mini-situation avec un Pflegeproblem à écrire en PESR. **Les solutions** sont dans un coin, à l'envers (rotation 180°) ou sur une 2e page.
+7. Une petite **Vokabelliste** (5–8 mots : Deutsch avec article | Français).
+8. En bas de page : sources, sources des images, nom et date.
 
 ### Design
-**Style par défaut (règle du 10.12.2026) : sketchnote**, comme ses exemples Instagram : titre gras en capitales, sections numérotées dans des pastilles de couleur, écriture manuscrite, surlignage, tableaux, encadrés « Merke » / « Tipp ». Référence : `ressources/plakat-stil.md` dans le dépôt, avec les exemples `ressources/plakat-stil-beispiele/` et le script `ressources/plakat-stil-sketch.py` (les lire et s'en servir si le dépôt est accessible). Même style pour ses « Erklärungen » (fiches explicatives).
-- 2–3 couleurs, avec un **code qui a un sens** (rouge = danger/complication, vert = Pflege, bleu = savoir) expliqué par les titres des blocs.
-- En A3 : titre ≥ 60 pt, titres de blocs ≥ 28 pt, texte ≥ 18 pt. Une seule famille de police.
-- Grille régulière, marges ≥ 15 mm, pas de bloc collé au bord.
-- Langue B1 ; glose française entre parenthèses pour les termes durs.
-- Mêmes règles d'images et de sources qu'en 5d. S'il fournit des exemples de Plakat, reprendre leur **organisation**, pas leur dessin.
+- 2–3 couleurs, avec un code qui a du sens et qui est expliqué : rouge = danger ou complication, vert = Pflege, bleu = savoir.
+- En A3 : titre ≥ 60 pt, titres de blocs ≥ 28 pt, texte ≥ 18 pt. Une police manuscrite lisible pour les titres et les bulles, une police simple pour les faits.
+- Grille régulière, marges ≥ 15 mm, beaucoup de blanc. Rien ne touche le bord.
+- Langue B1 partout. Pas de phrase de plus de 15 mots dans les bulles.
+- S'il envoie des exemples de Plakat, reprendre leur **organisation**, pas leur dessin.
 
 ### Technique et livraison
-Compose en HTML/SVG ou avec le skill canvas-design, rends en **PDF A3** (impression) et **PNG** (écran). Contrôle visuel obligatoire : regarder le rendu en entier puis en zoom sur chaque bloc (textes coupés, chevauchements, lignes qui traversent un texte).
+Composer en HTML/SVG (ou avec le skill canvas-design), puis rendre en **PDF A3** (pour imprimer) et en **PNG** (pour l'écran). Contrôle visuel obligatoire : regarder le rendu en entier, puis zoomer sur chaque bloc (textes coupés, chevauchements, flèches qui traversent un texte, image floue). Ensuite, proposer de faire ensemble les exercices « Jetzt du! ».
 
 ---
 
@@ -460,7 +479,7 @@ Lance **un sous-agent indépendant** (qui n'a rien écrit) avec `*.pages.json` e
 5. **Schémas** : chaque thème ⭐⭐⭐ qui a une forme a son schéma ; titres = conclusions ; lisibles.
 6. **Lernpaket** (s'il y en a un) : chaque MC-Frage a une seule bonne réponse et l'explication des mauvaises ; chaque exercice et chaque Fallbeispiel a sa Musterlösung ; Vitalwerte cohérents avec le cas ; rien hors du périmètre du PDF ; langue B1 et gloses françaises présentes.
 7. **Abschrift et images** (section 1b) : chaque page a son texte recopié ; aucun passage résumé à la place d'être recopié ; chaque image capturée a ses lignes « Text im Bild / Was man sieht / Was es bedeutet » ; aucun sens inventé pour une image incertaine. Il compare au hasard 5 pages de l'Abschrift avec les images `pages/p-NNN.png`.
-8. **Résumé fidèle, Präsentation, Plakat** (s'il y en a) : résumé fidèle : test « sans le cours » ≥ 9/10 et aucun chapitre du PDF absent ; présentation : limites de texte respectées, notes de l'orateur sur chaque slide de contenu, un seul style, chaque image a sa source et sa licence ; Plakat : chaque chiffre contre la page source, tailles de texte lisibles, sources en pied de page.
+8. **Résumé fidèle, Präsentation, Plakat** (s'il y en a) : résumé fidèle : test « sans le cours » ≥ 9/10 et aucun chapitre du PDF absent ; présentation : limites de texte respectées, notes de l'orateur sur chaque slide de contenu, un seul style, **aucune image générée ou inventée**, chaque image a sa source et sa licence ; Plakat : chaque chiffre contre la page source, une bulle « Frau Weber erklärt » par bloc, mots de liaison présents, exercices « Jetzt du! » avec solutions, tailles de texte lisibles, sources en pied de page.
 Il rend une liste courte : emplacement | problème | correction. Applique, puis livre.
 
 ---
