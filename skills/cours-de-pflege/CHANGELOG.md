@@ -7,3 +7,4 @@
 - **11.12.2026, 04:30** — Présentations avec de vraies images (cours, banques libres, Google CC, stock PowerPoint), jamais générées, « faites à la main » (5d). Plakat refait : Frau Weber explique (bulles B1, mots de liaison, exercices « Jetzt du! », solutions) (5e). Nouvelle **Prüfungsrunde** après chaque cours (oral-examen 10b : questions type examen, Fallbeispiel, problème, PESR, Ziel SMART, Maßnahmen, Evaluation). Nouvelle section « Le skill apprend » + fichier `apprentissages.md`.
 - **11.12.2026, 05:00** — Plakat (5e) : solutions à l'endroit sur une page 2 au dos ; plus jamais de texte à l'envers (demande de Williams).
 - **11.12.2026, 05:35** — Règle : chaque image annotée en allemand (grande image : étiquettes ; Plakat : numéros + clé + page « Die Bilder · beschriftet »). Scripts `annotate.py`, `numbered.py` ajoutés au skill.
+- **11.12.2026, 05:45** — Annotations d'images : allemand + latin obligatoires.

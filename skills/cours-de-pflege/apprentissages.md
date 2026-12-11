@@ -19,3 +19,4 @@ Le contenu des cours va dans `Wissen/`.
 - **11.12.2026** — Plakat en HTML (polices Caveat/Anton via npm @fontsource) rendu par Chromium en PDF A3 : plus fiable que PIL pour la mise en page ; 6 blocs + image + exercices tiennent sur une page avec texte 17–18 pt.
 - **11.12.2026** — Williams n'aime pas le texte à l'envers : solutions toujours à l'endroit, sur une page à part (dos du Plakat).
 - **11.12.2026** — Toujours annoter les images en allemand. Vérifier chaque point sur une copie marquée avant d'écrire les noms ; sur A3 les étiquettes directes sont trop petites → numéros + clé, et page à part avec étiquettes en grand.
+- **11.12.2026** — Noms sur les images : toujours allemand + latin (Glandula sublingualis…).

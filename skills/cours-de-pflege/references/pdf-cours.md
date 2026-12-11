@@ -417,12 +417,12 @@ Il veut une présentation **comme une personne l'a faite dans PowerPoint** : des
 - Vérifier que l'image est **médicalement juste**. Pas de patient reconnaissable, pas de logo, pas de filigrane, pas de photo d'une personne connue.
 - Une image par slide, bonne résolution, jamais déformée (proportions gardées), recadrée proprement.
 
-### Chaque image est annotée en allemand (règle du 11.12.2026)
-Toute image mise dans un Plakat, une présentation ou une explication porte **les noms de ce qu'elle montre, en allemand** (le terme latin en petit, gris, si utile). Une image sans légende ne passe pas.
+### Chaque image est annotée en allemand et en latin (règle du 11.12.2026)
+Toute image mise dans un Plakat, une présentation ou une explication porte **les noms de ce qu'elle montre, en allemand ET en latin** (ex. *Unterzungendrüse – Glandula sublingualis* ; allemand en gras, latin en gris italique ; règle du 11.12.2026). Abréviations latines seulement dans une clé trop courte (« Gl. »), le nom complet sur la grande image. Une image sans légende ne passe pas.
 1. L'image a déjà des noms allemands (manuel du cours) : la garder telle quelle.
 2. Sinon, **la regarder en grand**, repérer chaque structure, **vérifier les points** (les marquer sur une copie et la regarder) avant d'écrire les noms. Pas sûr d'une structure : ne pas la nommer.
 3. **Grande image** (PowerPoint, page entière) : étiquettes allemandes dans les marges + traits fins jusqu'au point (script `scripts/annotate.py` : texte gras, terme latin en gris).
-4. **Petite image** (Plakat A3, colonne de 9 cm) : **numéros** ① ② ③ sur l'image (`scripts/numbered.py`) + **clé allemande** juste dessous (chaque numéro collé à son mot), et la même image **en grand avec étiquettes** sur une page à part (« Die Bilder · beschriftet »).
+4. **Petite image** (Plakat A3, colonne de 9 cm) : **numéros** ① ② ③ sur l'image (`scripts/numbered.py`) + **clé allemand + latin** juste dessous (chaque numéro collé à son mot), et la même image **en grand avec étiquettes** sur une page à part (« Die Bilder · beschriftet »).
 5. Les étiquettes ajoutées par nous sont une Ergänzung : le dire dans la légende (« Beschriftung: Ergänzung* »).
 
 ### Ce qui fait « fait par un humain »
