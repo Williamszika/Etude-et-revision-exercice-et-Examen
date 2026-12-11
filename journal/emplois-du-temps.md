@@ -24,5 +24,5 @@ Les plans envoyés avant le 02.12.2026 (30.11., 01.12., 02.12.) ne sont pas reco
 | Do 10.12.2026 | 08:00–09:30 | CE 06 UE 2 Komplexe Akut- und Notfallsituationen | Viola Domko · LH 2 | |
 | Do 10.12.2026 | 10:00–11:30 | CE 05 UE 5 · **Hormonhaushalt** | Anja Funke · LH 2 | |
 | Do 10.12.2026 | 11:45–15:30 | CE 09 UE 3 Demenz · **herausforderndes Verhalten** (2 Blöcke) | Kerstin Schnapp-Benend · LH 2 | |
-| Fr 11.12.2026 | 08:00–09:30 | CE 06 UE 2 Komplexe Akut- und Notfallsituationen | Viola Domko · LH 2 | |
+| Fr 11.12.2026 | 08:00–09:30 | CE 06 In Notfallsituationen sicher handeln · UE 2 Komplexe Akut- und Notfallsituationen · **KHK, ACS, HI** | Viola Domko · LH 2 | |
 | Fr 11.12.2026 | 10:00–13:15 | CE 09 UE 3 Demenz · **Demenz im KH** (2 Blöcke) | Kerstin Schnapp-Benend · LH 2 | |

@@ -8,3 +8,16 @@ Une ligne par utilisation du skill.
 | 06.12.2026 | 21:05 | Ajouter le journal au skill installé | Paquet `.skill` envoyé | [journal](journal/2026-12.md) |
 | 09.12.2026 | 07:34 | Arbeitsauftrag Hormonhaushalt (11 PDF) | 7 groupes répondus + tableau | [journal](journal/2026-12.md) |
 | 09.12.2026 | 09:50 | Plakat somatotrope Achse : tout expliquer | Explication complète dans le chat | [journal](journal/2026-12.md) |
+| 11.12.2026 | 04:20 | Fusionner tous les skills Pflege dans un seul | Skill fusionné, paquet `.skill` envoyé | [journal](journal/2026-12.md) |
+| 11.12.2026 | 04:30 | Présentations vraies images, Plakat qui explique, Prüfungsrunde, apprentissage | Skill amélioré, paquet `.skill` envoyé | [journal](journal/2026-12.md) |
+| 11.12.2026 | 04:45 | Exemple de PowerPoint : Schilddrüse | 13 Folien, images des Kursunterlagen | [journal](journal/2026-12.md) |
+| 11.12.2026 | 04:55 | Plakat Schilddrüse | A3 sketchnote, Frau Weber erklärt + Jetzt du! | [journal](journal/2026-12.md) |
+| 11.12.2026 | 05:00 | Plakat : rien à l'envers | Solutions page 2, règle du skill changée | [journal](journal/2026-12.md) |
+| 11.12.2026 | 05:20 | Verdauungssystem complet, Plakate + explication | Plakat vue d'ensemble + Teil 1, plan 5 parties | [journal](journal/2026-12.md) |
+| 11.12.2026 | 05:35 | Images annotées en allemand | Teil 1 refait, règle + scripts dans le skill | [journal](journal/2026-12.md) |
+| 11.12.2026 | 06:05 | Comprendre à fond (pourquoi, comment) | Méthode « Warum ? » ajoutée au skill | [journal](journal/2026-12.md) |
+| 11.12.2026 | 06:20 | Plakat Teil 1 selon la méthode Warum | 4 pages A3 avec page « Warum? » | [journal](journal/2026-12.md) |
+| 11.12.2026 | 05:32 | Toujours utiliser ce skill ; où est le dépôt ? | Règle dans CLAUDE.md, réponse | [journal](journal/2026-12.md) |
+| 11.12.2026 | 05:37 | Plakat de tous les cours KHK de Frau Domko | 6 pages A3, 25 corrections du contrôle | [journal](journal/2026-12.md) |
+| 11.12.2026 | 08:49 | Beratung Frau Schneider en Plakat + Fall mit Fragen | 3 pages A3 (7–9) | [journal](journal/2026-12.md) |
+| 11.12.2026 | 11:38 | Plakat pour tout le PDF Marte Meo | 4 pages A3 | [journal](journal/2026-12.md) |

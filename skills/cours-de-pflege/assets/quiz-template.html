@@ -1,0 +1,187 @@
+<!--
+  INTERAKTIVES QUIZ — Vorlage / Template
+  =====================================
+  Pour utiliser ce template :
+  1. Remplacer le tableau QUIZ ci-dessous par tes questions (voir references/pdf-cours.md, section 5b).
+     Chaque question : { q, options[], correct (index 0-based), explain }.
+  2. Changer le titre dans <h1 id="topic"> et l'attribut <title>.
+  3. Enregistrer sous "[Thema]_Quiz.html". Le fichier fonctionne hors ligne, sans internet.
+-->
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1f2a28; --muted:#5d6b66;
+    --accent:#0f7a6b; --accent-soft:#dcefe9;
+    --right:#0f7a6b; --right-bg:#e2f2ec;
+    --wrong:#c2453d; --wrong-bg:#f7e4e2;
+    --line:#e3ddd0; --shadow:0 10px 30px rgba(31,42,40,.10);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:
+      radial-gradient(1200px 500px at 80% -10%, var(--accent-soft), transparent 60%),
+      var(--bg);
+    color:var(--ink); font-family:"Public Sans",system-ui,sans-serif;
+    line-height:1.55; -webkit-font-smoothing:antialiased;
+    display:flex; justify-content:center; padding:24px 16px 64px;
+  }
+  .wrap{width:100%; max-width:640px}
+  header{margin-bottom:18px}
+  .kicker{font-size:.78rem; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); font-weight:600}
+  h1{font-family:"Fraunces",Georgia,serif; font-weight:600; font-size:clamp(1.6rem,5vw,2.3rem); margin:.15em 0 0; line-height:1.1}
+  .bar{height:6px; background:var(--line); border-radius:99px; margin-top:18px; overflow:hidden}
+  .bar > i{display:block; height:100%; width:0; background:var(--accent); border-radius:99px; transition:width .35s ease}
+  .meta{display:flex; justify-content:space-between; font-size:.85rem; color:var(--muted); margin-top:8px}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:18px; box-shadow:var(--shadow); padding:24px 22px; margin-top:18px}
+  .qnum{font-size:.8rem; color:var(--muted); font-weight:600; letter-spacing:.04em}
+  .q{font-family:"Fraunces",Georgia,serif; font-size:1.25rem; font-weight:500; margin:6px 0 18px}
+  .opt{display:flex; gap:12px; align-items:flex-start; width:100%; text-align:left; background:#fff; border:1.5px solid var(--line);
+       border-radius:12px; padding:13px 14px; margin:9px 0; cursor:pointer; font:inherit; color:inherit; transition:border-color .15s, background .15s, transform .05s}
+  .opt:hover:not(:disabled){border-color:var(--accent)}
+  .opt:active:not(:disabled){transform:scale(.995)}
+  .opt .letter{flex:0 0 26px; height:26px; border-radius:50%; background:var(--accent-soft); color:var(--accent);
+       display:grid; place-items:center; font-weight:600; font-size:.85rem}
+  .opt.correct{background:var(--right-bg); border-color:var(--right)}
+  .opt.correct .letter{background:var(--right); color:#fff}
+  .opt.wrong{background:var(--wrong-bg); border-color:var(--wrong)}
+  .opt.wrong .letter{background:var(--wrong); color:#fff}
+  .opt:disabled{cursor:default}
+  .explain{margin-top:14px; padding:14px 16px; border-radius:12px; background:var(--accent-soft); border-left:4px solid var(--accent);
+       font-size:.95rem; display:none}
+  .explain.show{display:block; animation:fade .25s ease}
+  .explain b{color:var(--accent)}
+  @keyframes fade{from{opacity:0; transform:translateY(4px)}to{opacity:1; transform:none}}
+  .next{margin-top:18px; width:100%; padding:14px; border:none; border-radius:12px; background:var(--accent); color:#fff;
+       font:600 1rem "Public Sans",sans-serif; cursor:pointer; display:none}
+  .next.show{display:block}
+  .next:hover{filter:brightness(1.06)}
+  /* result */
+  .result{text-align:center; padding:30px 22px}
+  .score{font-family:"Fraunces",serif; font-size:3rem; font-weight:600; color:var(--accent); margin:6px 0}
+  .result p{color:var(--muted)}
+  .restart{margin-top:18px; padding:12px 22px; border:1.5px solid var(--accent); background:transparent; color:var(--accent);
+       border-radius:99px; font:600 .95rem sans-serif; cursor:pointer}
+  .review{margin-top:26px; text-align:left}
+  .review h3{font-family:"Fraunces",serif; font-weight:600; font-size:1.05rem; margin:0 0 10px}
+  .rev-item{font-size:.9rem; padding:10px 0; border-top:1px solid var(--line)}
+  .rev-item .badge{font-size:.72rem; font-weight:600; padding:2px 8px; border-radius:99px; margin-right:8px}
+  .badge.ok{background:var(--right-bg); color:var(--right)}
+  .badge.no{background:var(--wrong-bg); color:var(--wrong)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">Pflege · Lernquiz</div>
+    <h1 id="topic">Thema des Quiz</h1>
+    <div class="bar"><i id="progress"></i></div>
+    <div class="meta"><span id="counter">Frage 1</span><span id="liveScore">0 richtig</span></div>
+  </header>
+  <div id="app"></div>
+</div>
+
+<script>
+/* ====== QUESTIONS HIER EINFÜGEN / METTRE LES QUESTIONS ICI ======
+   correct = Index der richtigen Option (0 = A, 1 = B, 2 = C, 3 = D) */
+const QUIZ = [
+  {
+    q: "Welche Schockart entsteht durch einen starken Blutverlust?",
+    options: ["Kardiogener Schock", "Hypovolämischer Schock", "Septischer Schock", "Anaphylaktischer Schock"],
+    correct: 1,
+    explain: "<b>Hypovolämisch</b> = zu wenig Volumen (Blut/Flüssigkeit) im Körper (fr : hypovolémique). Kardiogen kommt vom Herzversagen, septisch von einer Infektion, anaphylaktisch von einer Allergie."
+  },
+  {
+    q: "Ein Patient ist blass, hat kalte Haut, niedrigen Blutdruck und einen schnellen Puls. Was tun Sie zuerst?",
+    options: ["Den Patienten allein lassen und später kontrollieren", "Vitalzeichen kontrollieren und Hilfe holen", "Dem Patienten Essen geben", "Den Patienten aufsetzen und gehen lassen"],
+    correct: 1,
+    explain: "Bei Schockzeichen gilt: <b>beobachten → Hilfe holen → überwachen</b>. Vitalzeichen kontrollieren und sofort Unterstützung anfordern hat Priorität (fr : contrôler les signes vitaux et alerter en premier)."
+  }
+];
+/* ================================================================ */
+
+const app = document.getElementById('app');
+const topicTitle = document.getElementById('topic').textContent;
+document.title = topicTitle + " — Quiz";
+let i = 0, score = 0, answered = false;
+const results = [];
+
+function progress(){
+  document.getElementById('progress').style.width = (i/QUIZ.length*100) + "%";
+  document.getElementById('counter').textContent = "Frage " + (i+1) + " / " + QUIZ.length;
+  document.getElementById('liveScore').textContent = score + " richtig";
+}
+
+function render(){
+  if(i >= QUIZ.length){ return finish(); }
+  answered = false;
+  progress();
+  const item = QUIZ[i];
+  const letters = ["A","B","C","D","E","F"];
+  const card = document.createElement('div');
+  card.className = 'card';
+  card.innerHTML = `<div class="qnum">FRAGE ${i+1}</div><div class="q">${item.q}</div>`;
+  item.options.forEach((opt, idx)=>{
+    const b = document.createElement('button');
+    b.className = 'opt';
+    b.innerHTML = `<span class="letter">${letters[idx]}</span><span>${opt}</span>`;
+    b.onclick = ()=>choose(idx, card, item);
+    card.appendChild(b);
+  });
+  const ex = document.createElement('div'); ex.className='explain'; ex.id='explain';
+  ex.innerHTML = `<b>Erklärung:</b> ${item.explain}`;
+  card.appendChild(ex);
+  const nx = document.createElement('button'); nx.className='next'; nx.id='next';
+  nx.textContent = (i === QUIZ.length-1) ? 'Ergebnis anzeigen →' : 'Nächste Frage →';
+  nx.onclick = ()=>{ i++; app.innerHTML=''; render(); };
+  card.appendChild(nx);
+  app.innerHTML=''; app.appendChild(card);
+}
+
+function choose(idx, card, item){
+  if(answered) return;
+  answered = true;
+  const opts = card.querySelectorAll('.opt');
+  opts.forEach((o,k)=>{
+    o.disabled = true;
+    if(k === item.correct) o.classList.add('correct');
+    if(k === idx && idx !== item.correct) o.classList.add('wrong');
+  });
+  const ok = idx === item.correct;
+  if(ok) score++;
+  results.push({q:item.q, ok, chosen:item.options[idx], right:item.options[item.correct]});
+  document.getElementById('explain').classList.add('show');
+  document.getElementById('next').classList.add('show');
+  progress();
+}
+
+function finish(){
+  document.getElementById('progress').style.width = "100%";
+  document.getElementById('counter').textContent = "Fertig!";
+  document.getElementById('liveScore').textContent = score + " / " + QUIZ.length;
+  const pct = Math.round(score/QUIZ.length*100);
+  let msg = pct>=80 ? "Sehr gut! / Très bien !" : pct>=50 ? "Gut — weiter üben! / Continue !" : "Nochmal wiederholen. / À revoir.";
+  let rev = `<div class="review"><h3>Überblick</h3>`;
+  results.forEach((r,n)=>{
+    rev += `<div class="rev-item"><span class="badge ${r.ok?'ok':'no'}">${r.ok?'richtig':'falsch'}</span>${n+1}. ${r.q}`;
+    if(!r.ok) rev += `<br><small>Deine Antwort: ${r.chosen} · Richtig: <b>${r.right}</b></small>`;
+    rev += `</div>`;
+  });
+  rev += `</div>`;
+  app.innerHTML = `<div class="card result"><div class="qnum">DEIN ERGEBNIS</div>
+    <div class="score">${score}/${QUIZ.length}</div><p>${pct}% — ${msg}</p>
+    <button class="restart" onclick="i=0;score=0;results.length=0;render()">Nochmal starten ↺</button>
+    ${rev}</div>`;
+}
+
+render();
+</script>
+</body>
+</html>
