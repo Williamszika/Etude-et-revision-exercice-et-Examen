@@ -13,3 +13,4 @@ Une ligne par utilisation du skill.
 | 11.12.2026 | 04:45 | Exemple de PowerPoint : Schilddrüse | 13 Folien, images des Kursunterlagen | [journal](journal/2026-12.md) |
 | 11.12.2026 | 04:55 | Plakat Schilddrüse | A3 sketchnote, Frau Weber erklärt + Jetzt du! | [journal](journal/2026-12.md) |
 | 11.12.2026 | 05:00 | Plakat : rien à l'envers | Solutions page 2, règle du skill changée | [journal](journal/2026-12.md) |
+| 11.12.2026 | 05:20 | Verdauungssystem complet, Plakate + explication | Plakat vue d'ensemble + Teil 1, plan 5 parties | [journal](journal/2026-12.md) |
