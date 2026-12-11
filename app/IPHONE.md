@@ -74,6 +74,20 @@ Tu n'as **rien à réinstaller** (Xcode, Flutter, l'app sont déjà là) — jus
 7. Attends le mail *« Welcome to the Apple Developer Program »* — souvent quelques heures,
    parfois 24–48 h.
 
+### Partie A (variante) — S'inscrire par le navigateur
+
+Au lieu de l'app iPhone (11.12.2026, elle préfère le navigateur) :
+
+1. **developer.apple.com/programs/enroll** (ou developer.apple.com → **Account**).
+2. Connexion avec **le même identifiant Apple que le Mac** (`zikabiabraham@protonmail.com`) + code 2FA.
+3. Accepte l'**Apple Developer Agreement** (si demandé).
+4. **« Start Your Enrollment »** → **Entity Type : Individual / Sole Proprietor**.
+5. Infos (nom légal, adresse — comme sur la pièce d'identité).
+6. ⚠️ Apple peut quand même demander la **vérification d'identité dans l'app iPhone
+   « Apple Developer »** (scan pièce + visage). Si ce message apparaît, c'est la seule
+   partie qui passe par le téléphone.
+7. **99 €/an** → attendre le mail *« Welcome to the Apple Developer Program »*.
+
 ### Partie B — Basculer l'app sur le compte payant (sur le Mac, 5 min)
 
 Une fois le mail reçu :
