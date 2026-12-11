@@ -76,7 +76,7 @@ Au **premier message texte** après une séance vocale, avant toute autre chose 
 ---
 
 ### Images : jamais fabriquées
-Pour une présentation, un Plakat ou une explication, les images viennent **de son cours, de banques d'images libres, de Google (filtre Creative Commons) ou des images de stock de PowerPoint**. On ne génère et on n'invente jamais une image ou une photo. Le détail est dans `pdf-cours.md` 5d. Le résultat doit avoir l'air fait par une personne, pas par une IA.
+Pour une présentation, un Plakat ou une explication, les images viennent **de son cours, de banques d'images libres, de Google (filtre Creative Commons) ou des images de stock de PowerPoint**. On ne génère et on n'invente jamais une image ou une photo. Le détail est dans `pdf-cours.md` 5d. **Chaque image est annotée en allemand** (noms des structures, avec numéros + clé sur un Plakat, étiquettes en grand sur une page à part) : `pdf-cours.md` 5d. Le résultat doit avoir l'air fait par une personne, pas par une IA.
 
 ---
 
