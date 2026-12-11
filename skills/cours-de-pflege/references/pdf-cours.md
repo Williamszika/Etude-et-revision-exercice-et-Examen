@@ -453,7 +453,7 @@ Comme ses exemples Instagram : titre gras en capitales, sections numérotées da
    - les Fachbegriffe difficiles glosés en français, entre parenthèses et en petit.
 4. Un fil qui relie les blocs : des **flèches avec un mot de liaison** dessus (« führt zu », « deshalb », « danach »), pour qu'il voie comment tout s'enchaîne.
 5. Un encadré **« Merke »** (le point d'examen) et un encadré **« Achtung »** (le danger ou le piège).
-6. Un encadré **« Jetzt du! »** avec 3 à 5 petits exercices sur l'affiche : un Lückentext avec les mots de liaison, une Zuordnung image ↔ mot, une question « Erklären Sie … » et une mini-situation avec un Pflegeproblem à écrire en PESR. **Les solutions** sont dans un coin, à l'envers (rotation 180°) ou sur une 2e page.
+6. Un encadré **« Jetzt du! »** avec 3 à 5 petits exercices sur l'affiche : un Lückentext avec les mots de liaison, une Zuordnung image ↔ mot, une question « Erklären Sie … » et une mini-situation avec un Pflegeproblem à écrire en PESR. **Les solutions** vont **à l'endroit** sur une **page 2** (le dos de l'affiche, même style) ; sur la page 1, un petit encadré « ✓ Lösungen → Seite 2 ». **Jamais de texte à l'envers** (demande de Williams du 11.12.2026).
 7. Une petite **Vokabelliste** (5–8 mots : Deutsch avec article | Français).
 8. En bas de page : sources, sources des images, nom et date.
 
