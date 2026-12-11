@@ -32,3 +32,9 @@ Quelle: Aufnahmen/Transkripte von Williams + Folien `quellen/marte-meo.pdf` (Abs
   1. **Rückzug**: still und unauffällig („die uns eigentlich am liebsten sind“: waschen, Rollstuhl, Flur, mittags zurück)
   2. **Völlig auffällig** („im 3-Minuten-Takt“): wer nicht wahrgenommen und nicht unterstützt wird, **holt sich die Aufmerksamkeit selbst** — wie das auffällige Kind über Negatives.
 - → **Pause** (ca. 11:32).
+
+## (11:55) — Klausur-Info, nicht Demenz
+- Lehrerin bietet an, die Unterlagen schon vorher hochzuladen (auch im Urlaub / von zu Hause).
+- Klausur: **Prävention und Gesundheitsförderung + Organsystem Verdauungstrakt** (vom Kurs gewählt) **+ Beratung**. „Verdauung ist nicht schwierig.“
+- Kurs: „von Beratung im Grunde keine Ahnung“. Lehrerin: Definition steht in den **Unterlagen von Frau Himmel** („heißer Tipp“) → *Beraten = ergebnisoffener und dialogischer Prozess, bei dem eine „maßgeschneiderte“, individuelle (Problem-)Lösung vorbereitet wird* (Himmel, Folie 3). Beratungsprozess = **mehrschrittig**. „Ich kann nichts mehr abfragen, als das, was Sie im Unterricht hatten.“
+- Danach: Technik (Stick, Ton).
