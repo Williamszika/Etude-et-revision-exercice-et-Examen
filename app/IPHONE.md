@@ -53,6 +53,50 @@ ensemble — une mise à jour de Flutter peut casser la compilation iOS.
 
 ---
 
+## 11.12.2026 — tu paies les 99 €/an (Apple Developer Program)
+
+Tu as dit : *« je suis prêt à payer les 99 euros pour Apple Store Developer. »*
+Ce que ça change, et **seulement ça** : la signature passe de **7 jours à 1 an**, et la limite
+de 3 apps disparaît. **Il faut toujours le Mac** pour installer, et il faudra relancer
+`flutter run` **une fois par an** + renouveler les 99 €. Ce n'est pas « à vie ».
+Tu n'as **rien à réinstaller** (Xcode, Flutter, l'app sont déjà là) — juste changer d'équipe.
+
+### Partie A — S'inscrire (sur l'iPhone, le plus simple)
+
+1. App Store → installe l'app **« Apple Developer »** (gratuite).
+2. Ouvre-la → onglet **Account** → connecte-toi avec **le même identifiant Apple que le Mac**
+   (`zikabiabraham@protonmail.com`). ⚠️ Le même, sinon la signature ne marche pas.
+3. **« Enroll »** / « S'inscrire au Apple Developer Program ».
+4. Type d'entité : **Individual / Sole Proprietor**.
+5. **Vérification d'identité** : scanner une pièce d'identité (passeport / carte) + le visage.
+   ⚠️ Le nom sur la pièce doit correspondre au nom du compte Apple.
+6. **99 €/an** (renouvellement auto — coupable plus tard dans les réglages).
+7. Attends le mail *« Welcome to the Apple Developer Program »* — souvent quelques heures,
+   parfois 24–48 h.
+
+### Partie B — Basculer l'app sur le compte payant (sur le Mac, 5 min)
+
+Une fois le mail reçu :
+
+```bash
+cd ~/Etude-et-revision-exercice-et-Examen/app && git pull
+open ios/Runner.xcworkspace   # ⚠️ .xcworkspace, pas .xcodeproj
+```
+
+Dans Xcode :
+1. **Xcode → Settings → Accounts** → clique ton Apple ID → une équipe **« Bi Abraham Zika »**
+   apparaît **sans** *(Personal Team)* : c'est la payante.
+2. Colonne de gauche → **Runner** → onglet **Signing & Capabilities** :
+   - **Automatically manage signing** coché
+   - **Team** → l'équipe **payante** (sans « Personal Team »)
+   - Bundle Identifier : peut rester `de.zika.deutschTaeglich`
+3. Branche l'iPhone, choisis-le comme destination en haut, appuie sur **▶︎**.
+
+Résultat : l'app est signée **pour 1 an**. Plus besoin de refaire chaque semaine.
+Un carré rouge dans Xcode → envoie-moi le **texte exact** du message.
+
+---
+
 ## Le mode d'emploi complet, si tu dois tout refaire un jour
 
 ### Avant de commencer — lis ces quatre lignes
