@@ -16,3 +16,4 @@ Une ligne par utilisation du skill.
 | 11.12.2026 | 05:20 | Verdauungssystem complet, Plakate + explication | Plakat vue d'ensemble + Teil 1, plan 5 parties | [journal](journal/2026-12.md) |
 | 11.12.2026 | 05:35 | Images annotées en allemand | Teil 1 refait, règle + scripts dans le skill | [journal](journal/2026-12.md) |
 | 11.12.2026 | 06:05 | Comprendre à fond (pourquoi, comment) | Méthode « Warum ? » ajoutée au skill | [journal](journal/2026-12.md) |
+| 11.12.2026 | 06:20 | Plakat Teil 1 selon la méthode Warum | 4 pages A3 avec page « Warum? » | [journal](journal/2026-12.md) |
