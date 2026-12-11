@@ -345,7 +345,7 @@ But : après avoir lu le résumé, l'apprenant connaît tout le cours. Le résum
 ```
 ## [Titre du cours, tel quel] (Seiten 4–7)
 [L'essentiel en phrases complètes et courtes, dans l'ordre du cours.]
-**Erklärung:** [1–3 phrases : pourquoi c'est ainsi, comment ça marche, le lien avec ce qui précède.]
+**Erklärung:** [les 10 questions « Warum ? » de SKILL.md pour chaque notion importante : définition, mot, lieu, mécanisme pas à pas, pourquoi, déclencheur, mouvement, fin, panne, Pflege.]
 [Schéma, tableau ou image du cours si le contenu a une forme]
 **Beispiel:** [1 ligne de pratique, seulement si la notion est abstraite]
 **Merke:** [1 ligne]

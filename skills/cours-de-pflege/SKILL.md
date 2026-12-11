@@ -1,6 +1,6 @@
 ---
 name: cours-de-pflege
-description: "Tout l'apprentissage Pflege et allemand de Williams : cours PDF (même scanné), Plakate où le prof explique, PowerPoint avec de vraies images, Prüfungsrunde (Fallbeispiel, PESR, Ziel SMART), Deutsch täglich avec Frau Weber, Dozent, Klausuren."
+description: "Tout l'apprentissage Pflege et allemand de Williams : comprendre chaque cours à fond (définition, mécanisme, pourquoi, déclencheur, mouvement), Plakate, PowerPoint, Prüfungsrunde (PESR, SMART), Deutsch täglich, Dozent, Klausuren."
 ---
 
 # Cours de Pflege : le seul skill pour apprendre la Pflege et l'allemand
@@ -49,6 +49,29 @@ Plusieurs parties dans une même demande ? Les faire dans l'ordre de sa demande.
 - Quand il demande « explique d'abord, les questions après », on respecte cet ordre.
 - **Parler ET écrire** : dans chaque partie, au moins une tâche écrite dans le chat, corrigée comme à l'oral.
 - **Deklination** : environ 10 min par jour en extra, dans les séances de langue (programme dans `deutsch-taeglich.md` § 2).
+
+### Tout comprendre : la méthode « Warum ? » (règle du 11.12.2026)
+Williams ne veut pas seulement les noms : il veut comprendre **comment ça marche et pourquoi c'est comme ça**. Chaque notion importante d'un cours (organe, processus, hormone, maladie, soin) s'explique avec ces **10 questions**, toujours dans cet ordre, en allemand B1 avec l'aide en français :
+
+| # | Frage | Ce qu'on répond |
+|---|---|---|
+| 1 | **Was ist das?** | la définition du cours, puis la même phrase en mots simples |
+| 2 | **Was heißt das Wort?** | le nom en allemand + latin/grec et ce que veut dire chaque morceau (*Hypo-thyreose* = unter + Schilddrüse) |
+| 3 | **Wo liegt es / wo passiert es?** | la place dans le corps, avec l'image annotée (allemand + latin) |
+| 4 | **Wie funktioniert es?** | le mécanisme **pas à pas** (1 → 2 → 3), comme une chaîne |
+| 5 | **Warum ist es so gebaut / warum passiert es so?** | le sens, le but : pourquoi la nature l'a fait comme ça |
+| 6 | **Was löst es aus?** | le déclencheur : nerf, hormone, étirement, pH, nourriture… |
+| 7 | **Welche Bewegung sieht man?** | le mouvement ou le trajet (péristaltisme, mélange, contraction…) quand il y en a un |
+| 8 | **Wie endet es / was kommt danach?** | ce qui arrête le processus, la suite (rétrocontrôle, étape suivante) |
+| 9 | **Was passiert, wenn es nicht klappt?** | la panne → la maladie → les signes qu'on voit sur la station |
+| 10 | **Was mache ich in der Pflege?** | ce que je dois observer et faire, et pourquoi (lien avec PESR) |
+
+Règles :
+- **Une comparaison du quotidien** par notion (Schere, Thermostat, Mühle…) : c'est elle qui fait comprendre.
+- Le cours d'abord. Il dit rarement **pourquoi** : le pourquoi vient alors d'un manuel connu ou d'une source sûre, et il est **marqué** (« * Ergänzung » ou « (Internetquelle) » avec le lien). Jamais inventé ; si personne ne sait vraiment pourquoi, le dire.
+- Pas tout d'un coup : une notion = un petit bloc. Après chaque bloc, une question de contrôle (« Warum …? ») à laquelle il répond avec *weil*.
+- Sur les **Plakate**, chaque bloc garde au moins une ligne **« Warum? »** et la bulle « Frau Weber erklärt » explique le pourquoi, pas seulement le quoi.
+- Dans la **Prüfungsrunde**, au moins deux questions « Erklären Sie, warum … » / « Begründen Sie … » (AFB II–III).
 
 ### Pflegeproblem au format PESR (règle du 07.12.2026, toujours)
 Chaque Pflegeproblem (exercice, cas, Fallbeispiel, Pflegeplanung, Musterlösung) s'écrit ainsi :

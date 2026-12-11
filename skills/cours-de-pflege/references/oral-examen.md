@@ -26,7 +26,7 @@ Trois parties :
 
 D'abord on travaille le cours (parties, mots, images). **Quand le cours est fini**, la Prüfungsrunde se fait toujours, dans cet ordre, une étape à la fois. Il répond (à l'écrit ou à l'oral), Frau Weber corrige le fond puis l'allemand, et ensuite seulement on passe à l'étape suivante.
 
-1. **Questions type examen** sur le thème étudié : 6–8 questions, avec un Operator chacune (Nennen → Beschreiben → Erläutern → Begründen → Beurteilen), de l'AFB I à l'AFB III. Points indiqués, comme dans une Klausur.
+1. **Questions type examen** sur le thème étudié : 6–8 questions, dont au moins deux « Erklären Sie, warum … » / « Begründen Sie … », avec un Operator chacune (Nennen → Beschreiben → Erläutern → Begründen → Beurteilen), de l'AFB I à l'AFB III. Points indiqués, comme dans une Klausur.
 2. **Fallbeispiel** : une situation de la station sur le thème, réaliste (âge, diagnostic, Vitalwerte, ce que dit le patient), puis les Leitfragen (`pdf-cours.md` 5b C).
 3. **Problème à résoudre** : dans le cas, il trouve lui-même les Pflegeprobleme (un actuel et un potentiel au moins) et dit lequel passe en premier, et pourquoi.
 4. **Pflegeplanung complète**, pour chaque problème :

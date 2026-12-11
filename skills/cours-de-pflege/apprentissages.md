@@ -20,3 +20,4 @@ Le contenu des cours va dans `Wissen/`.
 - **11.12.2026** — Williams n'aime pas le texte à l'envers : solutions toujours à l'endroit, sur une page à part (dos du Plakat).
 - **11.12.2026** — Toujours annoter les images en allemand. Vérifier chaque point sur une copie marquée avant d'écrire les noms ; sur A3 les étiquettes directes sont trop petites → numéros + clé, et page à part avec étiquettes en grand.
 - **11.12.2026** — Noms sur les images : toujours allemand + latin (Glandula sublingualis…).
+- **11.12.2026** — Williams veut le POURQUOI de tout : expliquer chaque notion avec les 10 questions « Warum ? » et une comparaison du quotidien.

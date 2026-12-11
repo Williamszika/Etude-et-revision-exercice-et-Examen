@@ -8,3 +8,4 @@
 - **11.12.2026, 05:00** — Plakat (5e) : solutions à l'endroit sur une page 2 au dos ; plus jamais de texte à l'envers (demande de Williams).
 - **11.12.2026, 05:35** — Règle : chaque image annotée en allemand (grande image : étiquettes ; Plakat : numéros + clé + page « Die Bilder · beschriftet »). Scripts `annotate.py`, `numbered.py` ajoutés au skill.
 - **11.12.2026, 05:45** — Annotations d'images : allemand + latin obligatoires.
+- **11.12.2026, 06:05** — Méthode « Warum ? » (10 questions par notion) dans SKILL.md ; résumé fidèle et Prüfungsrunde alignés.
