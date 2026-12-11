@@ -53,3 +53,17 @@ Quelle: Aufnahmen/Transkripte von Williams + Folien `quellen/marte-meo.pdf` (Abs
 - **Später:** Manu strampelt stark, **überstreckt den Kopf**, quengelt [Transkript: „knausert“, „bürgen“]. Mama: bleibt ruhig, lächelt, **streicht** über den Oberkörper, **benennt**: „Es dauert dir zu lang. Das kann ich verstehen … aber man kann nicht halb waschen [Transkript: „halb warten“].“ Reaktion ist **nicht hektisch** → „Ich sehe dich, ich höre dich, ich nehme dich ernst“ — Situation bleibt sicher (Papa im Hintergrund wird schon hektisch).
 - **Positiv leiten:** Mama hebt Manu etwas aus dem Wasser, **intensiviert den Blickkontakt**, freundlich: „Es ist alles gut, aber wir machen das jetzt fertig.“ → Sie **behält die Führung** (Seife muss abgewaschen werden).
 - **Warum wichtig, dass „nicht alles nach meiner Pfeife tanzt“?** Es gibt Dinge, die gemacht werden **müssen** (Sitzen nicht, Abwaschen schon) — und **schwierige Situationen kann man überstehen** („Augen zu und durch“). Wer das nicht lernt → **Vermeidungsstrategien** → bis zu **Panik** (Beispiel: wer nie U-Bahn fährt, weil andere es abnehmen, traut es sich irgendwann gar nicht mehr zu) → Selbstbild, Selbstvertrauen.
+
+## (12:28) — Video Manu, Teil 2: Abtrocknen, Blick woanders, Denkpause
+- **Abtrocknen** = Bestätigung: „Wir haben die schwierige Situation überstanden – jetzt geht es uns gut.“ Maria Aarts: **„ein Löffelchen Liebe und ein Löffelchen Essen“** → etwas Unangenehmes (Abtrocknen) wird in **liebevolle Zuwendung** verpackt und ist leichter zu ertragen.
+- Situation aus der Langzeitpflege: Mensch mit Demenz **guckt irgendwo hin** und ist davon nicht wegzukriegen.
+  - Grundsatz: **Kontaktmoment vor Aktionsmoment** — erst sicherstellen, dass er mich wahrgenommen hat (Blick- oder Körperkontakt).
+  - Ideen aus der Klasse: sich in sein Blickfeld bringen / mit dem Körper mitdrehen · Aufmerksamkeit holen · **mit in die Richtung schauen und fragen „Was ist denn da?“** („Gute Idee“).
+  - Kennen wir alle: man legt sich fast quer unter den Rollstuhl, um Kontakt zu bekommen.
+- Mama im Video: **folgt dem Blick** von Manu, schaut, was da ist, **benennt** es („Da liegt dein roter Ball“) und dreht sich zurück, damit ihr Gesicht da ist, wenn Manu Kontakt will = **„emotional anwärmen“**.
+- Manu: **Augen weit auf, Zunge kurz raus** = Gesicht der **Konzentration** (wie Dreijährige beim Puzzle, wie wir beim Renovieren). Vergleich **Windows-Sanduhr**: wer dann neue Infos eingibt, stört — der Computer „hängt“ oder stürzt ab. → Bedeutet: **„Bitte nicht stören, ich denke.“**
+  - Mama gibt **keinen neuen Input**, nur **Bestätigungslaute**. Wenn Manu fertig gedacht hat, dreht sie sich selbst zur Mama → schöner Kontakt → Mama bestätigt mit schönem Gesicht und Lauten.
+  - (Kopf halten: Nackenmuskulatur beim Säugling noch schwach.)
+- „Macht man doch von selbst?“ — **Ja und nein**: Wir sind psychologisch so angelegt (Kindchenschema, Stimme beim Kinderwagen), aber in vielen Kinderschutzvideos sieht man, dass Menschen es **nicht** tun — denen kann man mit solchen Bildern helfen, es zu lernen.
+- **„Hilf mir, es selbst zu tun.“** · **Marte Meo = lateinisch „aus eigener Kraft“** → Menschen befähigen, Dinge selbst zu lernen und zu tun.
+- Danach: Bilder ohne Kommentar, dann nächste Videos.
