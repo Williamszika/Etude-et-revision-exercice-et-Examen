@@ -19,3 +19,4 @@ Une ligne par utilisation du skill.
 | 11.12.2026 | 06:20 | Plakat Teil 1 selon la méthode Warum | 4 pages A3 avec page « Warum? » | [journal](journal/2026-12.md) |
 | 11.12.2026 | 05:32 | Toujours utiliser ce skill ; où est le dépôt ? | Règle dans CLAUDE.md, réponse | [journal](journal/2026-12.md) |
 | 11.12.2026 | 05:37 | Plakat de tous les cours KHK de Frau Domko | 6 pages A3, 25 corrections du contrôle | [journal](journal/2026-12.md) |
+| 11.12.2026 | 08:49 | Beratung Frau Schneider en Plakat + Fall mit Fragen | 3 pages A3 (7–9) | [journal](journal/2026-12.md) |
