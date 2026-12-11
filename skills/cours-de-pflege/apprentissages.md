@@ -15,3 +15,4 @@ Le contenu des cours va dans `Wissen/`.
 
 ## Enseignants et examens
 - Klausur 15.01.2027 (date déplacée du 05.01) : Prävention/Beratung + un Organsystem déjà étudié, choisi par le Dozent (voir `journal/examens.md`).
+- **11.12.2026** — Banques d'images (Wikimedia…) bloquées depuis l'espace de travail : prendre d'abord les figures des Kursunterlagen (bonne qualité, déjà légendées) ; pour d'autres images, passer par Chrome ou laisser un cadre « Bild einfügen ».
