@@ -1,6 +1,6 @@
 # Mitschrift Demenz im Krankenhaus — Fr 11.12.2026 (Frau Schnapp-Benend)
 
-Quelle: Aufnahmen/Transkripte von Williams. Transkriptfehler sind korrigiert und in [eckigen Klammern] benannt.
+Quelle: Aufnahmen/Transkripte von Williams + Folien `quellen/marte-meo.pdf` (Abschrift `quellen/marte-meo.md`, 22 Folien: Marte Meo, Basiselemente, Definition Demenz ICD-10, Formen, Expertenstandard Beziehungsgestaltung, herausforderndes Verhalten). Transkriptfehler sind korrigiert und in [eckigen Klammern] benannt.
 
 ## Teil (11:26) — Kommunikation: die Schritte (Methode aus den Niederlanden)
 *Methode = **Marte Meo** (im Transkript 11:32 „Matoneo-Training“) von **Maria Aarts** [Transkript: „Maria Arz“, „La Maria“]. Die Begriffe kommen „aus dem Niederländischen ins Englische“ (naming, telling).*
