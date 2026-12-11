@@ -38,3 +38,18 @@ Quelle: Aufnahmen/Transkripte von Williams + Folien `quellen/marte-meo.pdf` (Abs
 - Klausur: **Prävention und Gesundheitsförderung + Organsystem Verdauungstrakt** (vom Kurs gewählt) **+ Beratung**. „Verdauung ist nicht schwierig.“
 - Kurs: „von Beratung im Grunde keine Ahnung“. Lehrerin: Definition steht in den **Unterlagen von Frau Himmel** („heißer Tipp“) → *Beraten = ergebnisoffener und dialogischer Prozess, bei dem eine „maßgeschneiderte“, individuelle (Problem-)Lösung vorbereitet wird* (Himmel, Folie 3). Beratungsprozess = **mehrschrittig**. „Ich kann nichts mehr abfragen, als das, was Sie im Unterricht hatten.“
 - Danach: Technik (Stick, Ton).
+
+## (12:19) — Videoanalyse „Manu wird gebadet“ (Marte-Meo-Material)
+- Methode: **Aktionsanalyse** — Aktion und Reaktion sind im Alltag **schnell und kurz**, im Video kann man sie langsam anschauen.
+- **Manu**, Mädchen, **12 Wochen**, wird von der Mama gebadet (Video älter, „retro“, lizenziertes Marte-Meo-Material, Mama spricht Niederländisch).
+- **Beschreiben ≠ Bewerten** (wie gestern). Gefühle eines Säuglings = **Interpretation** → Parallele zu Menschen mit Demenz: Sie können es auch nicht verbalisieren, wir müssen viel interpretieren.
+- **Kontakt:** Blickkontakt Manu ↔ Mama · Manu entspannt, zugewandt · Mama lächelt, spricht mit **hellen, freundlichen Konversationstönen**.
+  - Marte-Meo-Begriffe: **„schönes Gesicht“** (lächelnd, freundlich, offen) + **„gute Stimme“** (helle, freundliche Töne). Aus dem Niederländischen *mooi* = schön, nett, gut, fein → Übersetzung egal.
+  - → **sicherer Raum / sichere Atmosphäre** durch Menschen („Safe Space“): Mama ruhig → Kind ruhig → man kann sich auf etwas **einlassen** (auch aufs Baden).
+- **Benennen der Umgebung:** „Guck mal, da ist der Papa. Der Papa kitzelt dich …“ → Mama erklärt der Welt; erweitert das **Urvertrauen** von der ersten Bezugsperson auf andere Menschen (gegen die Fragezeichen „Wer bin ich, wo bin ich, was passiert hier?“).
+- **Mama benennt vorher:** „Lass uns mal probieren zu sitzen.“ → Manu: **Abwehr** — Arme ran, Körper **versteift**, Gesichtsausdruck verändert, Geräusch (12 Wochen ist auch zu früh). → Mama ist **sozial aufmerksam**, **folgt** Manu und legt sie **wieder ins Wasser** [Transkript: „lädt sie wieder ins Wasser zu“; „das gefällt der Mama nicht“ = gemeint: Manu].
+  - Erfahrung für Manu: **Selbstwirksamkeit** — „Wenn ich zeige, dass ich etwas nicht will, bin ich Mama wichtig genug, dass sie es ernst nimmt und reagiert.“
+  - Ohne diese Erfahrung („es interessiert eh keinen“) → zwei Extreme: **nichts mehr machen** oder sich **aufblasen / auffällig** werden.
+- **Später:** Manu strampelt stark, **überstreckt den Kopf**, quengelt [Transkript: „knausert“, „bürgen“]. Mama: bleibt ruhig, lächelt, **streicht** über den Oberkörper, **benennt**: „Es dauert dir zu lang. Das kann ich verstehen … aber man kann nicht halb waschen [Transkript: „halb warten“].“ Reaktion ist **nicht hektisch** → „Ich sehe dich, ich höre dich, ich nehme dich ernst“ — Situation bleibt sicher (Papa im Hintergrund wird schon hektisch).
+- **Positiv leiten:** Mama hebt Manu etwas aus dem Wasser, **intensiviert den Blickkontakt**, freundlich: „Es ist alles gut, aber wir machen das jetzt fertig.“ → Sie **behält die Führung** (Seife muss abgewaschen werden).
+- **Warum wichtig, dass „nicht alles nach meiner Pfeife tanzt“?** Es gibt Dinge, die gemacht werden **müssen** (Sitzen nicht, Abwaschen schon) — und **schwierige Situationen kann man überstehen** („Augen zu und durch“). Wer das nicht lernt → **Vermeidungsstrategien** → bis zu **Panik** (Beispiel: wer nie U-Bahn fährt, weil andere es abnehmen, traut es sich irgendwann gar nicht mehr zu) → Selbstbild, Selbstvertrauen.
