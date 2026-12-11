@@ -79,3 +79,17 @@ Quelle: Aufnahmen/Transkripte von Williams + Folien `quellen/marte-meo.pdf` (Abs
   - **Bei Demenz genau andersrum**: sie **verlieren** diese Fähigkeiten, oft auch die **Körperwahrnehmung**. Video: Pfleger sagt „Hier ist Ihr Bett, hier kommt der Kopf hin, da die Füße“ — die Dame schaut nur von oben nach unten, kein Gefühl mehr, wie weit 1,60–1,70 m sind. → Prozesse **unterstützen**.
 - **Bestätigung**: enger Blickkontakt, schönes Gesicht reicht dem Kind schon (Hund und Klicker = wie Leckerchen). Kinder brauchen keine Süßigkeiten, sondern **Zuwendung**: „Papa hat es gesehen.“ Beispiel der Lehrerin: ihre Tochter (11) wirft beim Handball ein Tor und schaut sofort zur Mama auf die Tribüne — auch Ältere suchen Bestätigung.
 - Nächstes Video: **Inkontinenzversorgung**.
+
+## (12:50) — Inkontinenzversorgung · Video Johanna: Pullover anziehen
+- **Inkontinenzversorgung:** Wichtig ist, **deutlich zu machen, worum es geht**. Nichts ist schlimmer, als wenn Menschen eskalieren, weil sie nicht verstehen, was man von ihnen will. Würde und Privatsphäre ja — aber manchmal sinnvoll: **die Vorlage zeigen**: „Gucken Sie mal, so ein Ding haben Sie auch in der Hose, das würde ich gerne rausnehmen und ein neues reinmachen.“
+  - Ab einem gewissen Grad der Demenz ist **Scham** („oh Gott, ich bin inkontinent“) oft **nicht mehr das Thema** — wichtiger: Er muss verstehen, dass ich ihm **nichts tue** und ihm nicht in die Hose will, sondern nur die **Vorlage wechseln** will.
+- **Video Johanna (3 Monate), Papa zieht den orangen Pullover an:**
+  - Schwierigstes beim Pullover: **der Kopf** (jung wie alt).
+  - Papa lässt sich **viel Zeit** (nicht „schwierig → ganz schnell“), macht das Kopfloch groß, **benennt**: „Da müssen wir jetzt durch mit dem Kopf.“ → **Benennen, warten, positiv leiten** schrittweise, mit einem **Geräusch** untermalt, und **bestätigt sofort** („super, klasse“).
+  - So vermeidet man **Kreischsituationen**: Wenn man sofort weitermacht, fangen Kinder **später** an zu weinen, weil die **Verarbeitung im Gehirn länger dauert** (verzögerte Reaktion). → einen Moment abwarten, mit schönem Gesicht, schöner Stimme, Loben abfangen.
+  - **Erster Arm:** Papa hält den Ärmel hin (wie für ein größeres Kind) → Johanna (3 Monate) kann den Arm noch nicht durchstrecken → Papa muss den Arm „durchwursteln“ → Johanna protestiert sofort („Bist du bekloppt? Das kann ich nicht.“). Papa **nimmt das Geräusch auf**, wiederholt es (= Benennen: „ich habe wahrgenommen, dass dir das nicht passt“), sagt: „Geht nicht so gut heute Morgen.“
+  - **Zweiter Arm:** Papa **führt die Hand selbst** = er hat seine **Handlungsweise angepasst** → klappt, Johanna macht ein **zustimmendes** Geräusch.
+- **Schlüssel für die Arbeit mit Menschen mit Demenz:** Nicht aus der Versorgung kommen und klagen („Frau Meier hat nicht mitgemacht, alles boykottiert“), sondern **über das eigene Verhalten nachdenken**: im Kopf zurückspulen — Wo lief es schlecht? Habe ich gut angeleitet? Deutlich genug gesagt, was ich will? Genug **Zeit** gelassen?
+  - Die Vorstellung, man könne den Menschen mit Demenz so verändern, dass er „besser funktioniert“, ist **irrig**.
+  - Typisch auf Station: „Die ist nicht führbar, der Neurologe muss die Medikamente ändern“ → noch ein „Schüppchen Neuroleptikum“ [Transkript: „Neurologe“] — weil wir medizinisch auf Menschen mit Demenz schauen gelernt haben.
+- Johanna mit **9 Monaten**: Mama: „Kannst du dich hinstellen?“ — sie steht (Lehrerin: keines ihrer Kinder konnte das mit 9 Monaten auf Kommando).
