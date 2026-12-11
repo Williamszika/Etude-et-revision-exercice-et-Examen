@@ -11,3 +11,4 @@ Une ligne par utilisation du skill.
 | 11.12.2026 | 04:20 | Fusionner tous les skills Pflege dans un seul | Skill fusionné, paquet `.skill` envoyé | [journal](journal/2026-12.md) |
 | 11.12.2026 | 04:30 | Présentations vraies images, Plakat qui explique, Prüfungsrunde, apprentissage | Skill amélioré, paquet `.skill` envoyé | [journal](journal/2026-12.md) |
 | 11.12.2026 | 04:45 | Exemple de PowerPoint : Schilddrüse | 13 Folien, images des Kursunterlagen | [journal](journal/2026-12.md) |
+| 11.12.2026 | 04:55 | Plakat Schilddrüse | A3 sketchnote, Frau Weber erklärt + Jetzt du! | [journal](journal/2026-12.md) |
