@@ -67,3 +67,15 @@ Quelle: Aufnahmen/Transkripte von Williams + Folien `quellen/marte-meo.pdf` (Abs
 - „Macht man doch von selbst?“ — **Ja und nein**: Wir sind psychologisch so angelegt (Kindchenschema, Stimme beim Kinderwagen), aber in vielen Kinderschutzvideos sieht man, dass Menschen es **nicht** tun — denen kann man mit solchen Bildern helfen, es zu lernen.
 - **„Hilf mir, es selbst zu tun.“** · **Marte Meo = lateinisch „aus eigener Kraft“** → Menschen befähigen, Dinge selbst zu lernen und zu tun.
 - Danach: Bilder ohne Kommentar, dann nächste Videos.
+
+## (12:40) — Video Johanna und Papa (Waschen)
+- Johanna wird vom **Papa** versorgt (Papa spricht kein Deutsch → Lehrerin dolmetscht; Ton schlecht).
+- Johanna macht einen **Laut**, schaut „ins Nirvana“ → Papa **wiederholt den Laut** → Laute hin und her → **Johanna findet den Papa**.
+  - Wie bei Jungtieren (Tigerbaby ruft, Mama antwortet, sie finden sich in der Savanne).
+  - **Warum erzählt?** Der Laut heißt: „Ist hier einer? Hallo, wo bist du?“ (Gefühl wie in der Kreuzfahrtschiff-Übung: hilflos, allein, verschollen). **Rufende Bewohner/Patienten**: rufen nicht aus Spaß, sondern weil sie das Gefühl haben **„hier ist keiner“**. Durch die Demenz geht das „Ich bin doch hier, alles in Ordnung“ **immer wieder verloren** → in 5 Minuten ruft er wieder.
+- Papa **benennt** in vielen Worten: „Weißt du, was wir jetzt machen? Jetzt waschen wir dein Gesicht – mit diesem schönen **blauen Waschlappen**.“ (etwas viel Information, aber benennt). Er nennt auch **Mund, Nase, Augen**.
+  - **Benennen fördert Sprachentwicklung** (nicht heute, aber über die Zeit: Waschlappen, blau).
+  - Körperteile benennen → **Selbstwahrnehmung + Begriff** verknüpfen = **Körperwahrnehmung** lernen. Babys machen deshalb wilde Bewegungen, bis sie koordinierter werden.
+  - **Bei Demenz genau andersrum**: sie **verlieren** diese Fähigkeiten, oft auch die **Körperwahrnehmung**. Video: Pfleger sagt „Hier ist Ihr Bett, hier kommt der Kopf hin, da die Füße“ — die Dame schaut nur von oben nach unten, kein Gefühl mehr, wie weit 1,60–1,70 m sind. → Prozesse **unterstützen**.
+- **Bestätigung**: enger Blickkontakt, schönes Gesicht reicht dem Kind schon (Hund und Klicker = wie Leckerchen). Kinder brauchen keine Süßigkeiten, sondern **Zuwendung**: „Papa hat es gesehen.“ Beispiel der Lehrerin: ihre Tochter (11) wirft beim Handball ein Tor und schaut sofort zur Mama auf die Tribüne — auch Ältere suchen Bestätigung.
+- Nächstes Video: **Inkontinenzversorgung**.
