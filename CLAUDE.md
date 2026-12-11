@@ -10,6 +10,8 @@ Zahlen oder Quellen nennen, die nicht in ihren eigenen Unterlagen (PDFs im Repo)
 
 **AUFNAHMEN AUS DEM UNTERRICHT — seit 10.12.2026:** Schickt sie eine Aufnahme/Transkript der Lehrkraft (*„Wenn ich eine Aufnahme mache, du benutzt, was die Lehrerin sagt, damit du mir gut erklären kannst, und auch eine gute Zusammenfassung mit allen Punkten“*): 1. Aussagen der Lehrkraft als Hauptquelle nehmen (Transkriptfehler korrigieren und benennen), 2. einfach erklären (B1, FR-Hilfen), 3. Mitschrift in `schulung-*/mitschrift-*-DATUM.md` laufend ergänzen, 4. am Ende des Themas eine vollständige Zusammenfassung mit **allen** Punkten im Plakat-Stil (`ressources/plakat-stil.md`), Ergänzungen mit *.
 
+**SKILL cours-de-pflege — seit 11.12.2026:** Für jede Arbeit an ihren Pflege-Kursen (PDFs, Plakate, Präsentationen, Aufnahmen, Klausuren, Prüfungen) immer den Skill `cours-de-pflege` benutzen und nach `skills/cours-de-pflege/` (journal, HISTORIQUE, apprentissages) protokollieren.
+
 **PESR-FORMAT — seit 07.12.2026, für jedes Pflegeproblem in Übungen, Fällen und Planungen:** P · E · S · R als Punkte, dann EIN Satz „[P] …, weil [E] … Das zeigt sich daran, dass [S] … Er/Sie kann [R] …“, dann Ziel; potenziell = keine Symptome, sondern Risikofaktoren. Details: `ressources/pesr-format.md`.
 
 ---
