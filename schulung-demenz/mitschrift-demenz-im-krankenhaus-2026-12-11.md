@@ -3,7 +3,7 @@
 Quelle: Aufnahmen/Transkripte von Williams. Transkriptfehler sind korrigiert und in [eckigen Klammern] benannt.
 
 ## Teil (11:26) — Kommunikation: die Schritte (Methode aus den Niederlanden)
-*Die Lehrerin nennt die Methode in diesem Ausschnitt nicht beim Namen; „Maria Arz“ im Transkript = sehr wahrscheinlich **Maria Aarts**, Begründerin von **Marte Meo** [meine Deutung, im Unterricht nachfragen]. Die Begriffe kommen „aus dem Niederländischen ins Englische“ (naming, telling).*
+*Methode = **Marte Meo** (im Transkript 11:32 „Matoneo-Training“) von **Maria Aarts** [Transkript: „Maria Arz“, „La Maria“]. Die Begriffe kommen „aus dem Niederländischen ins Englische“ (naming, telling).*
 
 - Kinder sind am Anfang von den **Grundbedürfnissen** geprägt („Basics“): Hunger, volle Windel, Schlafen. Erst später beschäftigen sie sich mit Dingen (Finger, Füße, am Zeh lutschen) = **Entwicklung von Initiativen**.
 - **1. Initiativen wahrnehmen** — darauf achten, welche Initiativen uns das Gegenüber anbietet (bei Kindern wie bei älteren Menschen). Setzt **soziale Aufmerksamkeit** voraus: nicht nur durch den Dienst hetzen („jetzt Frau Meier …“), sondern mitkriegen, was in der Umgebung los ist.
@@ -18,3 +18,17 @@ Quelle: Aufnahmen/Transkripte von Williams. Transkriptfehler sind korrigiert und
   - Schüler-Beitrag: Bestätigen ist auch **Wertschätzung** („Ich sehe, was du machst“) — Lehrerin: „Ja, absolut.“
 - **Rückbezug Kreuzfahrtschiff-Übung** (früherer Teil, nicht aufgenommen): Gefühl war „entmenschlicht“, man will in Deckung gehen, merkt, was man alles **nicht** kann (nicht reden, keine Türen öffnen, nicht lesen) → man wird immer kleiner. Schlecht für das **Selbstwertgefühl**.
 - Übertragen auf die Station: „Herr Meier, haben Sie sich **schon wieder** den Zugang gezogen? Ich habe doch 1000-mal gesagt …“ → Was macht das mit seinem Selbstwert? („Oh, was habe ich denn jetzt schon wieder …“) — *Aufnahme bricht hier ab.*
+
+## Teil (11:32) — warum Schimpfen schadet, warum Marte Meo hilft
+- So eine Situation (Zugang gezogen, geschimpft) → „**Ich bin nichts wert**.“ Man sieht, wie die Leute im Bett **immer kleiner** werden; dann: „Oh, Entschuldigung, das wollte ich nicht.“
+- Er wollte nichts Böses, **er wusste nur nicht, was los war**. Pflaster jucken → er fängt an zu kratzen → Zugang in der Hand. **Keine Bösartigkeit** → warum schimpfen?
+- **Video aus dem Kinderschutz** (Ausbildung bei Maria Aarts): Mutter mit ADHS-Kind sagt 10 Minuten lang nur, was das Kind **nicht** tun soll („Geh da nicht dran, das habe ich dir 20-mal gesagt …“), **kein einziges Mal, was es tun könnte**.
+  - Besser: „Guck mal, hier sind Buntstifte und Papier … Was ist das? – Ein Auto. – Super, ein rotes Rennauto!“ → völlig andere Situation.
+  - Die Mutter ist nach Jahren nervlich am Anschlag — verständlich.
+  - **Ein halbes Jahr nach Marte-Meo-Training**: Mutter und Kind schmieren zusammen ein Butterbrot am Tisch, der Junge isst es. Vorher: keine gemeinsame Mahlzeit, Brot hingestellt, Fernseher an, weggegangen.
+- **Übertrag auf Angehörige** (Aufgabe der Pflege: anleiten, begleiten, unterstützen, **beraten**): „Gucken Sie mal, ich habe da was, das könnte weiterhelfen.“ Der Vater/die Mutter macht das **nicht mit Absicht**, sondern **weil er es nicht besser weiß und nicht besser kann** (weiß nicht, wie die Schritte hintereinander gehören). Das nimmt Angehörigen das Gefühl „Warum macht er das? Der weiß doch, dass ich weg muss!“
+- Mehr positiv leiten → Aktionen gelingen → bestätigen → Menschen entwickeln **mehr Initiativen** (inzwischen wissenschaftlich angeschaut, laut Lehrerin). Beispiel Kind: 1,50-m-Rutsche klappt → 2-m-Rutsche → irgendwann 5 m. Positive Erfahrungen → **Lerneffekte**, man traut sich mehr zu = normaler Entwicklungsprozess.
+- **Nur negative Erfahrungen** → zwei Wege:
+  1. **Rückzug**: still und unauffällig („die uns eigentlich am liebsten sind“: waschen, Rollstuhl, Flur, mittags zurück)
+  2. **Völlig auffällig** („im 3-Minuten-Takt“): wer nicht wahrgenommen und nicht unterstützt wird, **holt sich die Aufmerksamkeit selbst** — wie das auffällige Kind über Negatives.
+- → **Pause** (ca. 11:32).
