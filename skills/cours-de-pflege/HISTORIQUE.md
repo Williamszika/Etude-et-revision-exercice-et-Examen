@@ -22,3 +22,4 @@ Une ligne par utilisation du skill.
 | 11.12.2026 | 08:49 | Beratung Frau Schneider en Plakat + Fall mit Fragen | 3 pages A3 (7–9) | [journal](journal/2026-12.md) |
 | 11.12.2026 | 11:38 | Plakat pour tout le PDF Marte Meo | 4 pages A3 | [journal](journal/2026-12.md) |
 | 12.12.2026 16:05 | Verdauung Plakate Teil 2–5 (Magen, Leber/Galle/Pankreas, Dünndarm+Resorption, Dickdarm) + Übungen/Lösungen | schulung-verdauung/plakate/Plakat-Teil2-5-Magen-Leber-Darm.pdf |
+| 12.12.2026 16:50 | Plakate Prävention & Gesundheitsförderung, Beratung, Verhaltensänderung + Übungsklausur Herr Becker mit Erwartungshorizont | schulung-praevention/plakate/ |
