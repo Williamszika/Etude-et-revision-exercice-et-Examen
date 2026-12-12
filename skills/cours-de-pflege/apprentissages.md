@@ -22,3 +22,4 @@ Le contenu des cours va dans `Wissen/`.
 - **11.12.2026** — Noms sur les images : toujours allemand + latin (Glandula sublingualis…).
 - **11.12.2026** — Williams veut le POURQUOI de tout : expliquer chaque notion avec les 10 questions « Warum ? » et une comparaison du quotidien.
 - **11.12.2026** — Plakat sur plusieurs cours : une page A3 par thème (pas tout sur une), page Lösungen à la fin ; vérifier la hauteur de chaque page (scrollHeight ≤ 1587 px) et raccourcir le bloc le plus haut de la rangée. Le contrôleur repère surtout : faits non marqués *, wording des Folien pas mot à mot (ISBAR, CRM), NSTEMI ≠ « keine ST-Hebung » seulement.
+- 12.12.2026 : images en PNG 220 dpi → PDF de 30 Mo pour 6 pages ; convertir en JPEG (≤1400 px, q85) avant le rendu → 2,6 Mo.
