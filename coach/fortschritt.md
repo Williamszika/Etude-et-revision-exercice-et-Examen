@@ -27,6 +27,7 @@ encore « offen ». Après L7, retour au rythme normal de `heute.py` (Übungstag
 Pause entre les parties : 30 minutes par défaut ; Williams dit chaque jour s'il veut plus.
 
 ## Séances
+- **17.12.2026 07:40** — Arbeitsweise: pro Lektion zuerst Teil 1–3; Teil 4–6 später, täglich ein bisschen. Rückstand: L3 T4–6, L4 Diktat+Übersetzung, L5 T3–6.
 - **17.12.2026 07:08** — L6 im Chat (Teil A+B) + Analyse, Plan 6 Teile. L5: Teil 1–2 am 16.12. geübt (Marokko), Teil 3–6 offen.
 
 ## 2026-12-10, 18:29 · Lektion 5 komplett in den Chat + Analyse. Offen davor: L4 Diktat + Übersetzung (schriftlich), L3 Teil 4–6.
