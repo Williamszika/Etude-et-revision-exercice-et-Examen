@@ -26,6 +26,17 @@ encore « offen ». Après L7, retour au rythme normal de `heute.py` (Übungstag
 
 Pause entre les parties : 30 minutes par défaut ; Williams dit chaque jour s'il veut plus.
 
+## Rückstand (Stand 17.12.2026, zusammengestellt am 22.12.2026)
+
+| Lektion | Teile offen |
+|---|---|
+| L2 | 4–6 |
+| L3 | 4–6 |
+| L4 | Diktat + Übersetzung (Teil 6) |
+| L5 | 3 (zuerst), 4–6 |
+| L6 | 2–3, 4–6 |
+| L7 | 1–6 (nur im Chat gegeben) |
+
 ## Séances
 - **17.12.2026 08:31** — L6 Teil 1 geübt (Stimme); L6 Teil 2–3 später. L7 im Chat (Teil A+B) + Analyse.
 - **17.12.2026 07:40** — Arbeitsweise: pro Lektion zuerst Teil 1–3; Teil 4–6 später, täglich ein bisschen. Rückstand: L3 T4–6, L4 Diktat+Übersetzung, L5 T3–6.

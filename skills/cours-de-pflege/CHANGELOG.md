@@ -9,3 +9,4 @@
 - **11.12.2026, 05:35** — Règle : chaque image annotée en allemand (grande image : étiquettes ; Plakat : numéros + clé + page « Die Bilder · beschriftet »). Scripts `annotate.py`, `numbered.py` ajoutés au skill.
 - **11.12.2026, 05:45** — Annotations d'images : allemand + latin obligatoires.
 - **11.12.2026, 06:05** — Méthode « Warum ? » (10 questions par notion) dans SKILL.md ; résumé fidèle et Prüfungsrunde alignés.
+- **22.12.2026** — Paquet `.skill` préparé (installation à faire par Williams). Règles du journal qui manquaient dans le skill : « Nicht korrekt » (autocorrection d'abord), 6 parties par leçon, Teil 1–3 d'abord + rattrapage, examen du week-end, Frau Weber pose chaque mot. Nouveau : répétition espacée (`scripts/wiederholung.py`), compte à rebours et grand Fallbeispiel pour les Klausuren, kit Plakat (`assets/plakat/`, `scripts/plakat.py`), journal en un appel (`scripts/journal.py`), petite question = petite réponse, « Noch nicht unabhängig geprüft ».

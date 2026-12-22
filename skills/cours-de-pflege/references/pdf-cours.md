@@ -160,7 +160,7 @@ Travailler cette partie ensemble, dans cet ordre :
 1. **Ce qu'il n'a pas compris** : lui demander les mots, phrases et images qui bloquent. Expliquer **chacun en détail**, simplement, avec un exemple de la station ; le français est permis pour débloquer.
 2. **Ce qu'il a compris** : il explique la partie avec ses mots (en allemand si possible). Corriger le fond et la langue (règles de correction de SKILL.md, « Corriger »).
 3. **Les images de la partie, une par une** : même celles qu'il n'a pas citées. Montrer l'image, relire le texte dedans, expliquer le sens pas à pas. Pour une image marquée « nicht sicher verstanden », dire franchement ce qui reste incertain et chercher avec lui (son cours, son enseignant).
-4. **Contrôle** : 5 questions courtes sur la partie (AFB I à III), une à la fois.
+4. **Contrôle** : 5 questions courtes sur la partie (AFB I à III), une à la fois. Les ratées entrent dans la répétition espacée (SKILL.md).
 5. **Bilan** en 3 lignes : acquis, à revoir, mots nouveaux. Puis annoncer la partie suivante avec ses pages.
 
 ### Suivi
@@ -244,13 +244,15 @@ Technique :
 ### Kompakt
 1. **Titre** + ligne date/auteur.
 2. **Kernbotschaft** : 1–2 phrases.
-3. **Auf einen Blick** : le schéma d'ensemble.
-4. **Les thèmes** (3–7, format section 3), du plus important au moins important.
-5. **Top 10 fürs Examen** : 10 lignes, mots-clés + chiffres.
-6. **5 Prüfungsfragen** avec réponse modèle courte (Operatoren, nombre de points attendus).
-7. **Spickzettel** : ≤ 12 lignes.
-8. **Vokabelliste** (apprenant francophone).
-9. Sources (si recherche web) : liste courte.
+3. **Lernziele** : « Nach dieser Lektion kann ich … », 2 à 4 capacités **concrètes et vérifiables** (« Ich kann die vier Schockarten unterscheiden »), jamais vagues (« Ich verstehe Schock »). Chaque Lernziel est couvert par au moins une des 5 Prüfungsfragen.
+4. **Auf einen Blick** : le schéma d'ensemble.
+5. **Les thèmes** (3–7, format section 3), du plus important au moins important.
+6. **Prüfungsrelevanz** : 3 à 6 puces sur ce qui sera probablement demandé et où l'on se trompe : pièges classiques, paires faciles à confondre (*kardiogen* vs *hypovolämisch*), chiffres à retenir, Pflegemaßnahmen typiques. Ne pas répéter le Top 10 : ici, ce sont les **pièges**, pas la liste des faits.
+7. **Top 10 fürs Examen** : 10 lignes, mots-clés + chiffres.
+8. **5 Prüfungsfragen** avec réponse modèle courte (Operatoren, nombre de points attendus).
+9. **Spickzettel** : ≤ 12 lignes.
+10. **Vokabelliste** (apprenant francophone).
+11. Sources (si recherche web) : liste courte.
 
 Puis, dans le chat : **quiz interactif** de 5–8 QCM (outil de quiz si disponible), et une ligne : « Als Nächstes: MC-Fragen, schriftliche Übungen, ein Fallbeispiel oder mündlich üben? »
 
@@ -473,7 +475,12 @@ Comme ses exemples Instagram : titre gras en capitales, sections numérotées da
 - S'il envoie des exemples de Plakat, reprendre leur **organisation**, pas leur dessin.
 
 ### Technique et livraison
-Composer en HTML/SVG (ou avec le skill canvas-design), puis rendre en **PDF A3** (pour imprimer) et en **PNG** (pour l'écran). Contrôle visuel obligatoire : regarder le rendu en entier, puis zoomer sur chaque bloc (textes coupés, chevauchements, flèches qui traversent un texte, image floue). Ensuite, proposer de faire ensemble les exercices « Jetzt du! ».
+Le kit est dans le skill ; ne pas repartir de zéro :
+1. `python3 scripts/plakat.py neu <dossier>` copie `plakat.css`, les polices (Caveat, Anton) et `p1.html` (modèle avec tous les blocs : pastilles, bulle Frau Weber, Warum?, Merke, Achtung, Vokabeln, Jetzt du!).
+2. **Une page = un fichier** `p1.html`, `p2.html`… Plusieurs cours : une page A3 par thème, jamais tout sur une seule, et les Lösungen sur la dernière page.
+3. `python3 scripts/plakat.py <dossier> <Nom-du-PDF>` assemble un seul **PDF A3** léger (images réduites automatiquement) et un **PNG** par page. Il signale : page trop haute, texte qui sort, image absente ou sans noms allemand + latin, texte à l'envers, texte du modèle oublié. Corriger jusqu'à « OK » partout.
+
+Le script ne voit pas tout, surtout pas les **grands trous vides** : une longue clé sous une image étroite vide les colonnes voisines. Donner alors deux colonnes à l'image (`class="bild span2"`) ou déplacer un bloc court. Contrôle visuel obligatoire : regarder le rendu en entier, puis zoomer sur chaque bloc (textes coupés, chevauchements, flèches qui traversent un texte, image floue). Ensuite, proposer de faire ensemble les exercices « Jetzt du! ».
 
 ---
 
@@ -484,11 +491,12 @@ Lance **un sous-agent indépendant** (qui n'a rien écrit) avec `*.pages.json` e
 2. **Couverture** : aucun fait A (examen) du PDF n'a été oublié ; toutes les pages ont été lues.
 3. **Concision** : budget de mots respecté ; doublons entre sections ; phrases > 20 mots ; phrases qui n'apportent rien → à supprimer.
 4. **Clarté** : un Fachbegriff non expliqué ; une phrase qu'un apprenant de 2e année ne comprendrait pas au premier passage.
-5. **Schémas** : chaque thème ⭐⭐⭐ qui a une forme a son schéma ; titres = conclusions ; lisibles.
-6. **Lernpaket** (s'il y en a un) : chaque MC-Frage a une seule bonne réponse et l'explication des mauvaises ; chaque exercice et chaque Fallbeispiel a sa Musterlösung ; Vitalwerte cohérents avec le cas ; rien hors du périmètre du PDF ; langue B1 et gloses françaises présentes.
-7. **Abschrift et images** (section 1b) : chaque page a son texte recopié ; aucun passage résumé à la place d'être recopié ; chaque image capturée a ses lignes « Text im Bild / Was man sieht / Was es bedeutet » ; aucun sens inventé pour une image incertaine. Il compare au hasard 5 pages de l'Abschrift avec les images `pages/p-NNN.png`.
-8. **Résumé fidèle, Präsentation, Plakat** (s'il y en a) : résumé fidèle : test « sans le cours » ≥ 9/10 et aucun chapitre du PDF absent ; présentation : limites de texte respectées, notes de l'orateur sur chaque slide de contenu, un seul style, **aucune image générée ou inventée**, chaque image a sa source et sa licence ; Plakat : chaque chiffre contre la page source, une bulle « Frau Weber erklärt » par bloc, mots de liaison présents, exercices « Jetzt du! » avec solutions, tailles de texte lisibles, sources en pied de page.
-Il rend une liste courte : emplacement | problème | correction. Applique, puis livre.
+5. **Lernziele et Prüfungsrelevanz** : chaque Lernziel est vérifiable (commence par un verbe d'action : nennen, unterscheiden, erklären, beschreiben…) et a sa Prüfungsfrage ; la Prüfungsrelevanz nomme de vrais pièges du cours, sans répéter le Top 10.
+6. **Schémas** : chaque thème ⭐⭐⭐ qui a une forme a son schéma ; titres = conclusions ; lisibles.
+7. **Lernpaket** (s'il y en a un) : chaque MC-Frage a une seule bonne réponse et l'explication des mauvaises ; chaque exercice et chaque Fallbeispiel a sa Musterlösung ; Vitalwerte cohérents avec le cas ; rien hors du périmètre du PDF ; langue B1 et gloses françaises présentes.
+8. **Abschrift et images** (section 1b) : chaque page a son texte recopié ; aucun passage résumé à la place d'être recopié ; chaque image capturée a ses lignes « Text im Bild / Was man sieht / Was es bedeutet » ; aucun sens inventé pour une image incertaine. Il compare au hasard 5 pages de l'Abschrift avec les images `pages/p-NNN.png`.
+9. **Résumé fidèle, Präsentation, Plakat** (s'il y en a) : résumé fidèle : test « sans le cours » ≥ 9/10 et aucun chapitre du PDF absent ; présentation : limites de texte respectées, notes de l'orateur sur chaque slide de contenu, un seul style, **aucune image générée ou inventée**, chaque image a sa source et sa licence ; Plakat : chaque chiffre contre la page source, une bulle « Frau Weber erklärt » par bloc, mots de liaison présents, exercices « Jetzt du! » avec solutions, tailles de texte lisibles, sources en pied de page.
+Il rend une liste courte : emplacement | problème | correction. Applique, puis livre. Erreurs déjà vues, à chercher en premier : ajout sans *, texte des Folien qui n'est pas repris mot à mot (ISBAR, CRM), Ziel non mesurable, PESR incomplet. Le sous-agent ne peut pas tourner ? SKILL.md, « Contrôle impossible ».
 
 ---
 

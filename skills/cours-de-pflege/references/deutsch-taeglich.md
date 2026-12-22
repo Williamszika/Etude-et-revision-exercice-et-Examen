@@ -47,19 +47,19 @@ Dossiers utiles :
   Pas de listes, pas de tableaux, pas de markdown à l'oral.
 
 ### Corriger (sa demande explicite : plus de corrections, pas moins)
-1. Chaque vraie erreur est corrigée, une à la fois, tout de suite après sa phrase.
-2. Format court : « Fast! Man sagt: *Ich bin umgezogen.* — Sag es noch einmal. »
-3. Il répète **une fois** la phrase corrigée. Si c'est juste : « Genau. » et on continue.
-   Si c'est encore faux : redonner la phrase lentement, il répète encore une fois, puis on avance.
-4. Erreurs de prononciation : montrer le son, pas l'écriture (« *ü* — Lippen rund, wie bei *u*, aber *i* sagen »).
-5. Le Protokollant note chaque erreur (voir § 5).
+Le déroulé est dans SKILL.md, « Corriger » : « **Nicht korrekt.** » → il se corrige → un indice → la solution
+seulement s'il ne trouve pas → il dit une fois la phrase juste. Et aussi :
+- Frau Weber **pose elle-même chaque mot et chaque question** (elle dit le mot français, il dit l'allemand). Ne jamais lui
+  demander de lire la liste à voix haute : « Wir arbeiten zusammen » (02.12.2026).
+- Erreurs de prononciation : montrer le son, pas l'écriture (« *ü* — Lippen rund, wie bei *u*, aber *i* sagen »).
+- Le Protokollant note chaque erreur (voir § 5).
 
 ### « Lektion X complet » — la leçon ENTIÈRE dans le chat (règle du 24.11.2026)
 En vocal, le dépôt est souvent inaccessible. Ce que le vocal peut toujours voir, c'est **le chat**.
 Donc, **chaque fois qu'il écrit une leçon** en texte (« Lektion X », « lektion 10 », « Lektion X complet »,
 « ouvre la Lektion X », « donne-moi la leçon », ou au début de toute séance préparée en texte) :
 la leçon **complète** (étapes 1–6 ci-dessous), **puis toujours l'« Analyse du coach »** (section suivante).
-Outil : `python3 coach/lektion_chat.py X a` (Teil 1–2) et `… X b` (Teil 3–4), version prête pour le chat ;
+Outil : `python3 coach/lektion_chat.py X a` puis `… X b` (première et deuxième moitié de la **page**, pas les 6 parties du § 2), version prête pour le chat ;
 sinon l'ancien `coach/lektion_komplett.py` (mêmes arguments). Il sort chaque champ dans l'ordre de la page et vérifie
 qu'aucun ne manque (contrôle sur stderr) ; ensuite mettre en forme pour le chat (tableaux,
 solutions en fin de message, texte de la dictée caché, traductions allemandes dans les réponses).
@@ -88,7 +88,7 @@ solutions en fin de message, texte de la dictée caché, traductions allemandes 
 3. **Contrôle avant d'envoyer** : liste des clés du JSON (et des sous-clés `lesen`, `grammatik.verstehen`,
    `leben`) cochée une par une contre le message. Une clé manquante = le message n'est pas fini.
 4. Format : consignes en français, contenu allemand tel quel ; **toutes les solutions et Musterantworten à
-   la fin** dans un `<details>` « Réponses ». Trop long pour un message → deux messages (Teil 1–2, puis Teil 3–4),
+   la fin** dans un `<details>` « Réponses ». Trop long pour un message → deux messages (`a`, puis `b`),
    tous les deux dans le chat.
 5. Finir par l'Analyse du coach (ci-dessous), puis : « En vocal, dis : *Lektion X, Teil N, los geht's* ».
 6. Si Williams colle lui-même la page de l'app : la lire en entier et compléter **seulement ce qui
@@ -169,15 +169,32 @@ Williams ne doit jamais chercher lui-même : le coach regarde le dépôt et anno
 Sa règle : **environ 20 minutes par partie** (expliquer simplement, puis beaucoup de pratique),
 **environ 30 minutes pour la liste de vocabulaire**. Après chaque partie, une pause.
 
-Découpage par défaut d'une leçon :
+Découpage d'une leçon en **6 parties** (celui qu'on utilise vraiment depuis la L1) :
 
-| Teil | Blocs du JSON | Durée | Activité orale |
+| Teil | Blocs du JSON | Durée | Activité |
 |---|---|---|---|
-| 1 Wortschatz | `vokabeln`, `wortschatz` (Wort des Tages) | 30 min | **chaque** mot : sens, phrase d'exemple, puis sa propre phrase ; Wort des Tages + son test ; mini-quiz FR→DE (avec article) à la fin |
-| 2 Grammatik | `verb` (Verb des Tages), `grammatik` + `verstehen`, `kurzregel`, `training` | 20 min | Verb des Tages + test ; **chaque** Schritt de `verstehen` (explication simple, puis il produit 2–3 phrases), les pièges, le check ; puis les tâches du `training` |
-| 3 Lesen & Sprechen | `lesen` (Schritt 1–7), `telc` | 20 min | il lit à voix haute ; **mots non compris → tout expliquer** ; nacherzählen, Hauptaussage, **toutes** les fragen, grammatik + konnektoren du texte, erklären 30 s ; la Fertigkeit (`telc`) |
-| 4 Im Leben | `leben`, `aussprache`, `diktat`, `uebersetzung` | 20 min | jeu de rôle `leben` (avec les pièges), shadowing `aussprache`, **dictée lue par Frau Weber** (2×, lentement, phrase par phrase ; il écrit dans le chat ou répète), traduction orale |
-| + Extra Deklination | `deklination` + programme ci-dessous | 10 min | la Kette des 3 phrases (il dit chaque maillon), puis l'étape du jour |
+| 1 Wörter | `verb`, `wortschatz` (Wort des Tages), `vokabeln` | 30 min | Verb et Wort des Tages + leurs tests ; **chaque** mot : sens, exemple, sa propre phrase ; mini-quiz FR→DE avec article |
+| 2 Grammatik | `grammatik` + `verstehen`, `kurzregel`, `deklination` | 20 min | **chaque** Schritt (explication simple, puis il produit 2–3 phrases), les pièges, le check ; la Kette des 3 phrases, maillon par maillon |
+| 3 Lesen | `lesen` Schritt 1–3 | 20 min | il lit à voix haute ; **mots non compris → tout expliquer** ; nacherzählen, Hauptaussage, **toutes** les fragen |
+| 4 Text & Training | `lesen` Schritt 4–7, `training` | 20 min | Wortschatz, Grammatik et Konnektoren du texte, erklären 30 s ; toutes les tâches du training |
+| 5 Im Leben | `leben`, `aussprache`, `telc` | 20 min | jeu de rôle avec les pièges, shadowing, la Fertigkeit |
+| 6 Schreiben | `diktat`, `uebersetzung` | 20 min | dictée lue par Frau Weber (2×, lentement, phrase par phrase, il écrit dans le chat), traduction |
+| + Extra | programme Deklination ci-dessous | 10 min | l'étape du jour |
+
+Une leçon déjà commencée avec un autre découpage : suivre celui qui est écrit dans `fortschritt.md`.
+
+### L'ordre depuis le 17.12.2026 : Teil 1–3 d'abord
+1. Pour chaque leçon, travailler seulement **Teil 1, 2 et 3**, puis passer à la leçon suivante, jusqu'à la fin des leçons.
+2. À côté, **rattraper un peu chaque jour** les Teil 4–6 des leçons d'avant : **une** partie par jour, la plus ancienne d'abord.
+3. Un Teil 1–3 resté ouvert passe avant les Teil 4–6 en retard.
+4. Tenir la liste dans `coach/fortschritt.md`, section « ## Rückstand » (Lektion | Teile offen), à jour après chaque séance.
+   Au début d'une séance, dire en une ligne : « Heute: Lektion N, Teil X. Nachholen: Lektion M, Teil Y. »
+La leçon **complète** reste donnée dans le chat ; c'est l'entraînement qui suit cet ordre.
+
+### Le week-end : l'examen (règle du 09.12.2026)
+**Samedi Teil 1, dimanche Teil 2**, vers 22 h, sur tout ce qui a été appris du lundi au vendredi, au format de l'examen B1/B2.
+Correction et note le dimanche soir. **Seulement quand il le demande** (il prévient jeudi ou vendredi) : ne rien préparer
+d'avance. Le détail et les changements sont dans `CLAUDE.md`, qui prime.
 
 **Rien n'est sauté.** Si le temps manque, la partie s'arrête là où on est, et la **Stelle exacte** est
 notée (§ 5) ; la séance suivante reprend à cet endroit.
@@ -245,13 +262,13 @@ récente en haut. Exemple de forme (contenu fictif) :
 
 ```markdown
 ## 2026-11-02 · Lektion 8 · Deutsch täglich
-- Teile: 1 Wortschatz ✓ · 2 Grammatik ✓ · 3 Lesen ✓ · 4 Im Leben — abgebrochen
+- Teile: 1 Wörter ✓ · 2 Grammatik ✓ · 3 Lesen — abgebrochen · 4–6 später
 - Stärken: …
 - Schwierigkeiten: Perfekt mit *sein* (3×), Verb am Ende im Nebensatz (2×)
 - Mini-Prüfung: 7/10
-- Stelle: Teil 4, ab der Dictée
+- Stelle: Teil 3, ab Frage 4
 - Deklination: Étape 2 (possessifs) — pas encore sûr au datif
-- Nächstes Mal: 5 Min Perfekt mit *sein* am Anfang; Teil 4 nachholen
+- Nächstes Mal: 5 Min Perfekt mit *sein* am Anfang; Teil 3 fertig machen
 ```
 
 Avant chaque séance, relire les trois dernières entrées et commencer par 5 min sur la plus grosse

@@ -20,7 +20,7 @@ Le Dozent, c'est Frau Weber dans son rôle de Pflegepädagogin. Elle garde le m�
 1. **Il lit 4 chapitres** d'une maladie dans la Bibliothek. Le Dozent annonce les titres des 4 chapitres de la séance.
 2. Il écrit ou dit **« fertig »**.
 3. **Questions une à une**, dans cet ordre : **Theorie** → **Praxis auf Station** → **Pflegeplanung**. Les questions sont du même type qu'à l'**Abschlussprüfung** : Fallbezug, Operatoren « Definieren / Nennen / Beschreiben / Erläutern / Begründen Sie », AFB I → III (Operatoren dans `pdf-cours.md`, R3).
-4. Pour chaque réponse : corriger le **fond** (ce qui manque, ce qui est faux), puis l'**allemand** (une correction à la fois, il répète une fois).
+4. Pour chaque réponse : corriger le **fond** (ce qui manque, ce qui est faux), puis l'**allemand** (« Nicht korrekt », il se corrige ; SKILL.md, « Corriger »).
 5. **Bilan** en 3 lignes : su, à revoir, prochains chapitres. Les points à revoir reviennent 5 min au début de la séance suivante.
 6. **À la fin d'une maladie**, on écrit ensemble une Pflegeplanung : 2 ou 3 Pflegeprobleme au **format PESR** de SKILL.md, puis Ziele et Maßnahmen.
 
@@ -52,6 +52,26 @@ Il colle son emploi du temps de la semaine (heure, salle, CE, UE, Thema, Hinweis
 3. Faire un plan daté semaine par semaine jusqu'à la Klausur. On commence par le thème où sa note était la plus faible. La dernière semaine est réservée à une Probeklausur (`oral-examen.md`, « Simuler ») et à ses points faibles.
 4. Toute supposition sur l'examen est marquée « meine Vermutung, nicht aus deinen Unterlagen ».
 5. Le plan va dans le journal, puis on s'y tient : au début de chaque séance, dire où on en est dans le plan.
+
+### Sa méthode d'entraînement (décembre 2026)
+Un **seul grand Fallbeispiel par Organsystem, qui contient tout**, puis des questions difficiles comme dans la Klausur, pour qu'il **écrive beaucoup**.
+1. Un cas fictif sur l'Organsystem. Tous les autres thèmes de la Klausur (Prävention, Beratung…) se rapportent à **ce même patient**.
+2. 12 à 16 Aufgaben, un Operator et des points pour chacune, AFB I → III, avec au moins deux « Begründen Sie … » et un Pflegeproblem en PESR.
+3. Il écrit ses réponses **dans le chat, une Aufgabe à la fois**, en phrases complètes. Ne pas montrer l'Erwartungshorizont avant.
+4. Correction par Aufgabe : points obtenus / points possibles, ce qui manque, puis la langue. Une réponse sous la moitié des points est **réécrite une fois**, puis sa question entre dans la répétition espacée.
+5. À la fin : total, les trois thèmes les plus faibles, et ce qu'on refait demain.
+
+### Le compte à rebours
+Calculer les jours restants avec `current_time` et `journal/examens.md`, et le dire en une ligne au début de chaque séance d'examen (« Noch 24 Tage bis zur Klausur »).
+
+| Reste | Priorité |
+|---|---|
+| plus de 3 semaines | comprendre : un thème par séance, méthode « Warum ? » |
+| 3 à 1 semaine | écrire : le grand Fallbeispiel, les thèmes faibles |
+| dernière semaine | une Probeklausur en temps réel, puis seulement ses fautes |
+| la veille | Spickzettel et questions dues, 45 min au plus, rien de nouveau |
+
+**Zwischenprüfung** : il veut **une étape par jour**, à côté de Deutsch täglich. Prendre l'étape suivante dans `schulung-zwischenpruefung/`, la travailler, la noter, s'arrêter là.
 
 ## 6. En cours, en direct, ou avec un enregistrement (règle du 10.12.2026)
 

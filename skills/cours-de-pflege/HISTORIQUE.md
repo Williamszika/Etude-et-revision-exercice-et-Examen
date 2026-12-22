@@ -24,3 +24,4 @@ Une ligne par utilisation du skill.
 | 12.12.2026 16:05 | Verdauung Plakate Teil 2–5 (Magen, Leber/Galle/Pankreas, Dünndarm+Resorption, Dickdarm) + Übungen/Lösungen | schulung-verdauung/plakate/Plakat-Teil2-5-Magen-Leber-Darm.pdf |
 | 12.12.2026 16:50 | Plakate Prävention & Gesundheitsförderung, Beratung, Verhaltensänderung + Übungsklausur Herr Becker mit Erwartungshorizont | schulung-praevention/plakate/ |
 | 14.12.2026 07:27 | Kurze Erklärung: 7 Stationen vom Weg der Nahrung (aus Plakat Überblick) | – (Chat) |
+| 22.12.2026 | 14:57 | améliorations du skill cours-de-pflege | règles manquantes ajoutées, 3 scripts, kit Plakat, paquet .skill préparé | [journal](journal/2026-12.md) |
