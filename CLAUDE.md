@@ -2005,7 +2005,7 @@ Schlüssel nie im Chat und nie im Repo**; das Supabase-Token nur über das siche
 
 ## Schulungen und Klausuren
 
-**Nächste Klausur: 15.01.2027** — Gesundheitsförderung, Prävention, Beratung + ein Organsystem (ihre Nachricht vom 23.11.2026). Auf Nachfrage gewählt: **„Je dépose les cours dans Drive“** — sie legt die Kurs-PDFs (mit dem Organsystem) in Google Drive; dann lesen, Zusammenfassung + Probeklausur + Lernplan bis 15.01. bauen. Bis dahin nichts erfinden.
+**Nächste Klausur: 15.01.2027** — Verdauungstrakt (vom Kurs gewählt, Info 11.12.2026) + Gesundheitsförderung, Prävention, Beratung zu diesem Organsystem. Plakate und Übungsklausur: `schulung-verdauung/plakate/`, `schulung-praevention/plakate/` (geprüft 22.12.2026). Vorher (Nachricht vom 23.11.2026): Auf Nachfrage gewählt: **„Je dépose les cours dans Drive“** — sie legt die Kurs-PDFs (mit dem Organsystem) in Google Drive; dann lesen, Zusammenfassung + Probeklausur + Lernplan bis 15.01. bauen. Bis dahin nichts erfinden.
 
 - **`zusammenfassungen/`** — **der einzige Schulungs-Link. Nur die zusammengefassten Kurse und
   ihre Erklärungen.** → `https://claude.ai/artifact/7nrNDXtzTUdMquigJJzvZj` (Favicon 📖).

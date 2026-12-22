@@ -23,3 +23,6 @@ Le contenu des cours va dans `Wissen/`.
 - **11.12.2026** — Williams veut le POURQUOI de tout : expliquer chaque notion avec les 10 questions « Warum ? » et une comparaison du quotidien.
 - **11.12.2026** — Plakat sur plusieurs cours : une page A3 par thème (pas tout sur une), page Lösungen à la fin ; vérifier la hauteur de chaque page (scrollHeight ≤ 1587 px) et raccourcir le bloc le plus haut de la rangée. Le contrôleur repère surtout : faits non marqués *, wording des Folien pas mot à mot (ISBAR, CRM), NSTEMI ≠ « keine ST-Hebung » seulement.
 - 12.12.2026 : images en PNG 220 dpi → PDF de 30 Mo pour 6 pages ; convertir en JPEG (≤1400 px, q85) avant le rendu → 2,6 Mo.
+- 22.12.2026 : contrôle des Plakate Verdauung, Prävention et Beratung. À vérifier toujours : lire les FLÈCHES des schémas, pas seulement les mots (Mizellen → Blut était faux ; Glukosidase agit au duodenum ; TTM : la Vorbereitung a besoin des deux stratégies) ; un numéro posé sur l'image ne doit pas cacher la structure ; « S » en PESR = signes visibles, pas une répétition de E ; Ziel avec un chiffre et une heure.
+- 22.12.2026 : GIP : l'image PDF 5 le montre seulement comme frein de l'estomac, la dictée de Frau Funke l'associe aussi à la bile et au pancréas → à demander en cours.
+- 22.12.2026 : enregistrer base.css avec chaque dossier de Plakat (oublié le 12.12. dans teil2-5).
