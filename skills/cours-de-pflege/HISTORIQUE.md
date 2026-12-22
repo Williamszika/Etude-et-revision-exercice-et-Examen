@@ -26,3 +26,4 @@ Une ligne par utilisation du skill.
 | 14.12.2026 07:27 | Kurze Erklärung: 7 Stationen vom Weg der Nahrung (aus Plakat Überblick) | – (Chat) |
 | 22.12.2026 | 14:57 | améliorations du skill cours-de-pflege | règles manquantes ajoutées, 3 scripts, kit Plakat, paquet .skill préparé | [journal](journal/2026-12.md) |
 | 22.12.2026 | 15:03 | contrôler les Plakate Verdauung et faire les autres mises à jour | Plakate Verdauung (12 p.) et Prävention/Beratung (7 p.) comparés page par page aux sources, corrections faites, PDF refaits ; 10 questions dans la répétition espacée | [journal](journal/2026-12.md) |
+| 22.12.2026 | 15:09 | appliquer les 7 mises à jour proposées pour le skill | 7 ajouts faits et testés, nouveau paquet .skill | [journal](journal/2026-12.md) |

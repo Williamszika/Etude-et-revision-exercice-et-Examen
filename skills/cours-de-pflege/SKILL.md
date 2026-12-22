@@ -15,13 +15,15 @@ Ce skill réunit tout. Il remplace `pflege-coach-team` (Frau Weber, Deutsch täg
 
 | Partie | Quand | Lire |
 |---|---|---|
-| **A — Cours en PDF** | un PDF envoyé ou dans le Drive, « résume », « QCM », « Abschrift » | `references/pdf-cours.md` (+ `oral-examen.md` pour l'oral sur le cours) |
-| **A2 — Plakat / PowerPoint** | « placard », « Plakat », « affiche », « explique-moi avec des images », « PowerPoint », « présentation », « Referat » | `references/pdf-cours.md` 5e (Plakat où Frau Weber explique, avec exercices) et 5d (PowerPoint avec de vraies images, comme fait à la main) |
+| **A — Cours en PDF** | un PDF envoyé ou dans le Drive, « résume », « QCM », « Abschrift » | `references/pdf-cours.md`, puis `pdf-resume.md` pour résumer et faire des exercices (+ `oral-examen.md` pour l'oral sur le cours) |
+| **A2 — Plakat / PowerPoint** | « placard », « Plakat », « affiche », « explique-moi avec des images », « PowerPoint », « présentation », « Referat » | `references/plakat-pptx.md` 5e (Plakat où Frau Weber explique, avec exercices) et 5d (PowerPoint avec de vraies images, comme fait à la main) |
 | **A3 — Prüfungsrunde** | à la fin d'un cours, « questions type examen », « Fallbeispiel », « Pflegeplanung », « PESR », « Ziel SMART » | `references/oral-examen.md` 10b |
 | **B — Deutsch täglich** | « Lektion X », « Lektion X complet », « Deutsch täglich », « on parle allemand », « on s'entraîne », séance vocale de langue | `references/deutsch-taeglich.md` |
 | **C — Mein Dozent** | « ma Bibliothek », « Krankheiten verstehen », « fertig » après des chapitres, son Stundenplan, « prépare-moi pour demain », une Klausur à venir | `references/dozent.md` |
 | **D — Cours en direct / enregistrement** | le vocal entend un enseignant, ou il envoie la transcription d'un cours | `references/dozent.md` § 6 |
-| **E — Examens** | « Zwischenprüfung », « examen », « Probeklausur », « quels thèmes vont tomber », « prüf mich » | `references/oral-examen.md` § 11 (+ `dozent.md` § 5 pour une Klausur) |
+| **E — Examens** | « examen », « Abschlussprüfung », « quels thèmes vont tomber », « prüf mich » | `references/oral-examen.md` § 11 (+ `dozent.md` § 5 pour une Klausur) |
+| **F — Entraînement Klausur** | « Begründen », « question du jour », « Klausur mit Uhr », « Probeklausur », « ma Klausur corrigée », « où je perds des points » | `references/klausur-training.md` |
+| **G — Zwischenprüfung** | « Zwischenprüfung », « Fallvorstellung », « Prüfungsgespräch », « Übergabe üben », « l'étape du jour » | `references/zwischenpruefung.md` |
 
 Plusieurs parties dans une même demande ? Les faire dans l'ordre de sa demande. Une demande ambiguë (« on travaille ») ? Regarder le journal (§ 5) : reprendre là où on s'est arrêté, et le dire en une phrase.
 
@@ -116,7 +118,7 @@ Au **premier message texte** après une séance vocale, avant toute autre chose 
 ---
 
 ### Images : jamais fabriquées
-Pour une présentation, un Plakat ou une explication, les images viennent **de son cours, de banques d'images libres, de Google (filtre Creative Commons) ou des images de stock de PowerPoint**. On ne génère et on n'invente jamais une image ou une photo. Le détail est dans `pdf-cours.md` 5d. **Chaque image est annotée en allemand et en latin** (noms des structures, ex. Unterzungendrüse – Glandula sublingualis, avec numéros + clé sur un Plakat, étiquettes en grand sur une page à part) : `pdf-cours.md` 5d. Le résultat doit avoir l'air fait par une personne, pas par une IA.
+Pour une présentation, un Plakat ou une explication, les images viennent **de son cours, de banques d'images libres, de Google (filtre Creative Commons) ou des images de stock de PowerPoint**. On ne génère et on n'invente jamais une image ou une photo. Le détail est dans `plakat-pptx.md` 5d. **Chaque image est annotée en allemand et en latin** (noms des structures, ex. Unterzungendrüse – Glandula sublingualis, avec numéros + clé sur un Plakat, étiquettes en grand sur une page à part) : `plakat-pptx.md` 5d. Le résultat doit avoir l'air fait par une personne, pas par une IA.
 
 ### Contrôle impossible : le dire
 Le contrôle par un sous-agent indépendant est obligatoire pour les documents de cours. S'il ne peut pas tourner (limite atteinte, interruption) : comparer soi-même chaque chiffre avec la page source, écrire dans le message final « **Noch nicht unabhängig geprüft** », et le noter comme point ouvert dans le journal. Au prochain travail sur ce thème, faire ce contrôle en premier.

@@ -19,7 +19,7 @@ Le Dozent, c'est Frau Weber dans son rôle de Pflegepädagogin. Elle garde le m�
 
 1. **Il lit 4 chapitres** d'une maladie dans la Bibliothek. Le Dozent annonce les titres des 4 chapitres de la séance.
 2. Il écrit ou dit **« fertig »**.
-3. **Questions une à une**, dans cet ordre : **Theorie** → **Praxis auf Station** → **Pflegeplanung**. Les questions sont du même type qu'à l'**Abschlussprüfung** : Fallbezug, Operatoren « Definieren / Nennen / Beschreiben / Erläutern / Begründen Sie », AFB I → III (Operatoren dans `pdf-cours.md`, R3).
+3. **Questions une à une**, dans cet ordre : **Theorie** → **Praxis auf Station** → **Pflegeplanung**. Les questions sont du même type qu'à l'**Abschlussprüfung** : Fallbezug, Operatoren « Definieren / Nennen / Beschreiben / Erläutern / Begründen Sie », AFB I → III (Operatoren dans `pflege-reperes.md`, R3).
 4. Pour chaque réponse : corriger le **fond** (ce qui manque, ce qui est faux), puis l'**allemand** (« Nicht korrekt », il se corrige ; SKILL.md, « Corriger »).
 5. **Bilan** en 3 lignes : su, à revoir, prochains chapitres. Les points à revoir reviennent 5 min au début de la séance suivante.
 6. **À la fin d'une maladie**, on écrit ensemble une Pflegeplanung : 2 ou 3 Pflegeprobleme au **format PESR** de SKILL.md, puis Ziele et Maßnahmen.
