@@ -24,20 +24,22 @@ Diese Anweisung gilt **immer** und hat Vorrang vor älteren Routine-Texten.
 
 Ihr Wunsch am 27.12.2026 (Sprachanruf): *„J'aimerais qu'on reprenne tout à zéro. Tout ce qui était passé, tu
 supprimes tout."* Auf Nachfrage gewählt: **nur Deutsch täglich löschen** (Pflege-Material unangetastet) und
-**gleicher Plan, Lektion 1 = heute (27.12.2026)**.
+**gleicher Plan**. Dann präzisiert: *„on reprend à partir de demain lundi … sur le même lien"* →
+**Lektion 1 = Montag 28.12.2026** (heute, Sonntag 27.12., ist noch nichts), **derselbe Artifact-Link** (keine
+neue URL). Lektion-1-Inhalt schreibt die Morgenroutine (ihr Wunsch: *„la routine du matin le génère demain"*).
 
 | | |
 |---|---|
 | Gelöscht | die **18 Lektionen** 16.10.–06.12.2026 aus `lektionen/` (Git-Historie, nicht zurückholen ohne ihre Bitte). Pflege-Material unberührt. |
-| Lektion 1 | **Sonntag 27.12.2026** |
-| Takt | **jeder zweite Tag** ab Lektion 1 (kein Mo–Sa-Vorlauf mehr): 27.12. L1 · 28.12. Übungstag · 29.12. L2 · … |
+| Lektion 1 | **Montag 28.12.2026** (27.12. = VORHER, nichts) |
+| Takt | **jeder zweite Tag** ab Lektion 1 (kein Mo–Sa-Vorlauf mehr): 28.12. L1 · 29.12. Übungstag · 30.12. L2 · … |
 | Pausen | **`pausen.json` geleert** — alle früheren Pausen hinfällig |
 | Programm | unverändert **99 Lektionen**, B1 einmal (29 Blöcke × 3), Kurse B1.1 (L1–45) / B1.2 · Wochenende = Prüfung (09.12-Regel gilt weiter) |
-| Ende | **L99 = Sonntag 11.07.2027** (aus `heute.py --plan`) |
+| Ende | **L99 = Montag 12.07.2027** (aus `heute.py --plan`) |
 
-Gerechnet wird weiter **nur** in `heute.py`: jetzt **`START = 2026-12-27`**, **`WECHSEL = 2026-12-25`** (vor
-START, damit ab Lektion 1 der Zwei-Tage-Takt gilt, ohne Mo–Sa-Vorlauf). Geprüft: 27.12. = LEKTIONSTAG L1,
-29.12. = L2. **Alle Datums-, `START`- und Lektionsangaben weiter unten (16.10.2026, WECHSEL 23.10., die
+Gerechnet wird weiter **nur** in `heute.py`: jetzt **`START = 2026-12-28`**, **`WECHSEL = 2026-12-26`** (vor
+START, damit ab Lektion 1 der Zwei-Tage-Takt gilt, ohne Mo–Sa-Vorlauf). Geprüft: 28.12. = LEKTIONSTAG L1,
+30.12. = L2. **Alle Datums-, `START`- und Lektionsangaben weiter unten (16.10.2026, WECHSEL 23.10., die
 Pausen- und Kurs-Datumstabellen) sind damit für die Zeitrechnung überholt** — die Inhaltsregeln der Lektionen
 (Blöcke, B1, nichts erfinden, Wochenend-Prüfung) gelten unverändert. `b1.html`/`einstufungen.json` tragen die
 alten Daten noch; bei nächster Gelegenheit nachziehen.
