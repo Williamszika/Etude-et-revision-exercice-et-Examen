@@ -35,8 +35,8 @@ import sys
 from datetime import date, datetime, timedelta
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-START = date(2026, 10, 16)
-WECHSEL = date(2026, 10, 23)         # Lektion 7 — ab hier jeden zweiten Tag
+START = date(2026, 12, 27)           # Neustart 27.12.2026 (ihr Wunsch: alles auf null)
+WECHSEL = date(2026, 12, 25)         # vor START: ab Lektion 1 jeder zweite Tag (kein Mo–Sa-Vorlauf mehr)
 TAKT = 2                             # ab WECHSEL: jeder TAKT-te Tag ist Lektionstag
 RUHETAG = 6                          # Sonntag (Python weekday) — nur bis WECHSEL; in JS getDay() = 0
 PRO_THEMA = 3                        # Lektionen pro Grammatikthema

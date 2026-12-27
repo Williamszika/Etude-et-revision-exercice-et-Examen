@@ -20,6 +20,28 @@ Zahlen oder Quellen nennen, die nicht in ihren eigenen Unterlagen (PDFs im Repo)
 
 Diese Anweisung gilt **immer** und hat Vorrang vor älteren Routine-Texten.
 
+### ★★★ NEUSTART AM 27.12.2026 — gewinnt gegen alle Datums- und Lektionsangaben weiter unten
+
+Ihr Wunsch am 27.12.2026 (Sprachanruf): *„J'aimerais qu'on reprenne tout à zéro. Tout ce qui était passé, tu
+supprimes tout."* Auf Nachfrage gewählt: **nur Deutsch täglich löschen** (Pflege-Material unangetastet) und
+**gleicher Plan, Lektion 1 = heute (27.12.2026)**.
+
+| | |
+|---|---|
+| Gelöscht | die **18 Lektionen** 16.10.–06.12.2026 aus `lektionen/` (Git-Historie, nicht zurückholen ohne ihre Bitte). Pflege-Material unberührt. |
+| Lektion 1 | **Sonntag 27.12.2026** |
+| Takt | **jeder zweite Tag** ab Lektion 1 (kein Mo–Sa-Vorlauf mehr): 27.12. L1 · 28.12. Übungstag · 29.12. L2 · … |
+| Pausen | **`pausen.json` geleert** — alle früheren Pausen hinfällig |
+| Programm | unverändert **99 Lektionen**, B1 einmal (29 Blöcke × 3), Kurse B1.1 (L1–45) / B1.2 · Wochenende = Prüfung (09.12-Regel gilt weiter) |
+| Ende | **L99 = Sonntag 11.07.2027** (aus `heute.py --plan`) |
+
+Gerechnet wird weiter **nur** in `heute.py`: jetzt **`START = 2026-12-27`**, **`WECHSEL = 2026-12-25`** (vor
+START, damit ab Lektion 1 der Zwei-Tage-Takt gilt, ohne Mo–Sa-Vorlauf). Geprüft: 27.12. = LEKTIONSTAG L1,
+29.12. = L2. **Alle Datums-, `START`- und Lektionsangaben weiter unten (16.10.2026, WECHSEL 23.10., die
+Pausen- und Kurs-Datumstabellen) sind damit für die Zeitrechnung überholt** — die Inhaltsregeln der Lektionen
+(Blöcke, B1, nichts erfinden, Wochenend-Prüfung) gelten unverändert. `b1.html`/`einstufungen.json` tragen die
+alten Daten noch; bei nächster Gelegenheit nachziehen.
+
 ### ★★★ SEIT 09.12.2026: Wochenende = Prüfung — gewinnt gegen die „Probeprüfung jeden zweiten Samstag“
 
 Ihr Wunsch am 09.12.2026: *„les samedis et les dimanches soient pour les examens. Examen 1, partie 1,
