@@ -78,7 +78,12 @@
   .band .reihe i.wdh{background:var(--tgbg);}
   /* Kennzahlen */
   .kennz{max-width:800px;margin:16px auto 0;display:grid;
-    grid-template-columns:repeat(3,1fr);gap:10px;}
+    grid-template-columns:repeat(4,1fr);gap:10px;}
+  .kennz .z .zt{font-size:.52em;color:var(--ink-soft);font-weight:400;letter-spacing:0;}
+  .aktiv{max-width:800px;margin:10px auto 0;display:flex;gap:6px;justify-content:center;align-items:center;}
+  .aktiv i{width:15px;height:15px;border-radius:4px;background:rgba(127,127,127,.22);}
+  .aktiv i.on{background:#2e8b57;}
+  .aktiv .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-right:4px;}
   .kennz>div{background:var(--card);border:1px solid var(--line);border-radius:11px;
     padding:11px 13px;}
   .kennz .z{font-family:var(--serif);font-weight:700;font-size:1.45rem;line-height:1.1;
@@ -90,7 +95,6 @@
     .ring{width:96px;height:96px;}
     .ring .gross{font-size:1.8rem;}
     .kennz{grid-template-columns:1fr 1fr;}
-    .kennz div:last-child{grid-column:1/-1;}
   }
   @media (prefers-reduced-motion:reduce){.ring .fl{transition:none;}}
   .streak{display:inline-block;margin-top:12px;font-family:var(--mono);font-size:12.5px;
@@ -736,6 +740,7 @@
     <div class="reihe" id="bandReihe"></div>
   </div>
   <div class="kennz" id="kennz"></div>
+  <div class="aktiv" id="aktivstrip" title="Deine letzten 7 Tage — grün = gelernt"></div>
 </header>
 
 <div class="datebar" id="datebar"></div>
@@ -977,7 +982,9 @@ document.addEventListener('click',function(ev){
     const an=zeile.classList.toggle('gewusst');
     try{ an?localStorage.setItem(zeile.dataset.key,'1')
            :localStorage.removeItem(zeile.dataset.key); }catch(e){}
+    if(an)tagAktiv();
     zaehleVokabeln(zeile.closest('.vk-liste'));
+    if(typeof aktualisiereKennzahlen==='function')aktualisiereKennzahlen();
     return;
   }
 
@@ -2618,6 +2625,56 @@ function lektionAm(iso){
   return n;
 }
 function probeAm(d){ return !!d&&d.getDay()===6&&isoVon(d)>WECHSEL&&istLektionsTag(d); }
+
+/* ---- Lernfortschritt: Mots sus, Serie, 7-Tage-Aktivität ----
+   Alles aus dem localStorage dieses Geräts (wie die Vokabelhaken selbst). */
+function vkSusGesamt(){
+  let n=0;
+  try{ for(let i=0;i<localStorage.length;i++){
+    const k=localStorage.key(i);
+    if(k&&k.slice(0,3)==='vk-'&&localStorage.getItem(k)) n++;
+  } }catch(e){}
+  return n;
+}
+function tagAktiv(){
+  try{
+    const iso=heuteISO();
+    const s=JSON.parse(localStorage.getItem('dt-tage')||'[]');
+    if(!s.includes(iso)){ s.push(iso); localStorage.setItem('dt-tage',JSON.stringify(s)); }
+  }catch(e){}
+}
+function serieTage(){
+  let s=[]; try{ s=JSON.parse(localStorage.getItem('dt-tage')||'[]'); }catch(e){}
+  const set=new Set(s); const d=alsDatum(heuteISO()); if(!d) return 0;
+  if(!set.has(isoVon(d))){ d.setDate(d.getDate()-1); if(!set.has(isoVon(d))) return 0; }
+  let n=0; while(set.has(isoVon(d))){ n++; d.setDate(d.getDate()-1); }
+  return n;
+}
+function aktualisiereKennzahlen(){
+  let woerter=0;
+  LEKTIONEN.forEach(l=>{
+    const a=(l.vokabeln&&l.vokabeln.woerter)
+      ||(l.lesen&&l.lesen.wortschatz&&l.lesen.wortschatz.woerter)||[];
+    woerter+=a.length;
+  });
+  const sus=Math.min(vkSusGesamt(),woerter);
+  const rest=Math.max(0,Math.round((alsDatum(ETAPPE_ENDE)-alsDatum(heuteISO()))/86400000));
+  const serie=serieTage();
+  const kz=document.getElementById('kennz');
+  if(kz) kz.innerHTML=
+     '<div><div class="z">'+sus+(woerter?'<span class="zt"> / '+woerter+'</span>':'')+'</div><div class="b">Wörter sitzen</div></div>'
+    +'<div><div class="z">'+LEKTIONEN.length+'</div><div class="b">Lektionen gemacht</div></div>'
+    +'<div><div class="z">'+serie+'</div><div class="b">Tage in Folge</div></div>'
+    +'<div><div class="z">'+rest+'</div><div class="b">Tage bis '+fmtDate(ETAPPE_ENDE).kurz+'</div></div>';
+  const strip=document.getElementById('aktivstrip');
+  if(strip){
+    let s=[]; try{ s=JSON.parse(localStorage.getItem('dt-tage')||'[]'); }catch(e){}
+    const set=new Set(s); let h='<span class="lbl">7 Tage</span>'; const d=alsDatum(heuteISO());
+    if(d){ d.setDate(d.getDate()-6);
+      for(let i=0;i<7;i++){ h+='<i class="'+(set.has(isoVon(d))?'on':'')+'"></i>'; d.setDate(d.getDate()+1); } }
+    strip.innerHTML=h;
+  }
+}
 function zeichneFortschritt(){
   const neueste=LEKTIONEN.length?LEKTIONEN[0]:null;
   const z=(neueste&&neueste.zyklus)||{};
@@ -2665,19 +2722,9 @@ function zeichneFortschritt(){
         +(z.grammatik?' · '+z.grammatik:'')):'');
   }
 
-  /* Drei Zahlen, die alle drei ehrlich gezählt sind. */
-  let woerter=0;
-  LEKTIONEN.forEach(l=>{
-    const a=(l.vokabeln&&l.vokabeln.woerter)
-      ||(l.lesen&&l.lesen.wortschatz&&l.lesen.wortschatz.woerter)||[];
-    woerter+=a.length;
-  });
-  const rest=Math.max(0,Math.round((alsDatum(ETAPPE_ENDE)-alsDatum(heuteISO()))/86400000));
-  const kz=document.getElementById('kennz');
-  if(kz) kz.innerHTML=
-     '<div><div class="z">'+LEKTIONEN.length+'</div><div class="b">Lektionen da</div></div>'
-    +'<div><div class="z">'+woerter+'</div><div class="b">Vokabeln gesammelt</div></div>'
-    +'<div><div class="z">'+rest+'</div><div class="b">Tage bis zum '+fmtDate(ETAPPE_ENDE).kurz+'</div></div>';
+  /* Vier Zahlen (Wörter sitzen · Lektionen · Tage in Folge · Tage bis Ende)
+     plus die 7-Tage-Aktivität — alle ehrlich gezählt. */
+  aktualisiereKennzahlen();
 }
 zeichneFortschritt();
 
