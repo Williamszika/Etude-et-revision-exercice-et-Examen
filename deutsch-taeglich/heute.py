@@ -139,13 +139,28 @@ def _verschiebende_tage(von, bis):
     return n
 
 
+def _lernindex(d):
+    """Index (ab 0) von d in der Folge der Nicht-Sonntage ab START, ohne Pausentage.
+    Seit 02.01.2027: der Sonntag ist Prüfungstag, keine Lektion — der Zwei-Tage-Takt
+    läuft über die übrigen Tage weiter (ihr Wunsch: „l'examen que le dimanche, les
+    autres jours comme d'habitude")."""
+    n, x = 0, START
+    while x < d:
+        if x.weekday() != 6 and not in_pause(x):
+            n += 1
+        x += timedelta(days=1)
+    return n
+
+
+def ist_pruefungstag(d):
+    """Sonntag = Prüfungstag (Teil 1 + 2 der Wochenprüfung, auf ihr Signal gebaut)."""
+    return d >= START and not in_pause(d) and d.weekday() == 6
+
+
 def ist_lektionstag(d):
-    if d < START or in_pause(d):
+    if d < START or in_pause(d) or d.weekday() == 6:
         return False
-    if d <= WECHSEL:
-        return d.weekday() != RUHETAG
-    # Pausentage schieben den Takt: nach einer Pause geht es mit einer Lektion weiter.
-    return ((d - WECHSEL).days - _verschiebende_tage(WECHSEL, d)) % TAKT == 0
+    return _lernindex(d) % TAKT == 0
 
 
 def lektion_von(d):
@@ -185,9 +200,9 @@ def effektiver_start(d):
 
 
 def probe_am(d):
-    """Probeprüfung an jedem Samstag, der Lektionstag ist — seit dem 23.10.2026 jeder
-    zweite Samstag, erstmals am 31.10.2026."""
-    return d.weekday() == 5 and d > WECHSEL and ist_lektionstag(d)
+    """Seit 02.01.2027: keine Probeprüfung mehr in einer Lektion — die Prüfung ist der
+    Sonntag (ist_pruefungstag). Deshalb immer False."""
+    return False
 
 
 def status(d):
@@ -200,6 +215,9 @@ def status(d):
                 'bis': p[1].isoformat(), 'weiter': nach.isoformat()}
     if d < START:
         return {'art': 'VORHER', 'datum': d.isoformat(), 'start': START.isoformat()}
+    if ist_pruefungstag(d):
+        return {'art': 'PRUEFUNGSTAG', 'datum': d.isoformat(),
+                'tag': WOCHENTAGE[d.weekday()], 'lektionVorher': lektion_von(d)}
     if not ist_lektionstag(d):
         # Bis zum 23.10.2026: Sonntag = Ruhetag. Danach ist jeder Tag ohne Lektion ein
         # Übungstag, auch der Sonntag.
@@ -265,6 +283,9 @@ def main():
               % (s['datum'], ' (Sonntag: Ruhetag mit Wochenrückblick)' if s.get('ruhetag') else ' (Tag ohne Lektion)'))
     elif s['art'] == 'VORHER':
         print('%s · VORHER — die Etappe beginnt am %s.' % (s['datum'], s['start']))
+    elif s['art'] == 'PRUEFUNGSTAG':
+        print('%s · PRUEFUNGSTAG (Sonntag) — die Wochenprüfung, auf ihr Signal gebaut. Keine Lektion.'
+              % s['datum'])
     else:
         z = s['zyklus']
         print('%s · LEKTIONSTAG · Lektion %d von %d%s'

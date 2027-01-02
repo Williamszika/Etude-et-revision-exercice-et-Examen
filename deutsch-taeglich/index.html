@@ -716,7 +716,7 @@
 <header class="hero">
   <div class="heroin">
     <div>
-      <p class="eyebrow">A2 ✓ · Kurs B1 · Abschlussprüfung 12.07.2027 · dann B2</p>
+      <p class="eyebrow">A2 ✓ · Kurs B1 · Abschlussprüfung 13.08.2027 · dann B2</p>
       <h1>Deutsch täglich</h1>
       <p class="hero-sub">Eine Lektion <b>jeden zweiten Tag</b> — Block für Block, von oben nach unten.
       Jedes Grammatikthema drei Lektionen lang: <i>entdecken</i>, <i>üben</i>, <i>anwenden</i>.
@@ -1995,6 +1995,7 @@ function baueTage(){
     const iso=isoVon(d);
     if(nachDatum[iso]){ letzte=nachDatum[iso]; out.push({typ:'lektion',datum:iso,l:letzte}); }
     else if(letzte&&pauseVon(iso)){ out.push({typ:'pause',datum:iso,l:letzte,p:pauseVon(iso)}); }
+    else if(letzte&&d.getDay()===0){ out.push({typ:'pruefung',datum:iso,l:letzte}); }
     else if(letzte){ out.push({typ:'uebung',datum:iso,l:letzte}); }
   }
   return out.reverse();          /* neueste zuerst */
@@ -2013,10 +2014,10 @@ function buildBar(){
     const b=document.createElement('button');
     const kurz=fmtDate(e.datum).kurz;
     const ru=e.typ==='uebung'&&istRuhetag(e);
-    b.textContent=(ru?'☾ ':(e.typ==='uebung'?'✎ ':(e.typ==='pause'?'⏸ ':'')))+
+    b.textContent=(ru?'☾ ':(e.typ==='uebung'?'✎ ':(e.typ==='pause'?'⏸ ':(e.typ==='pruefung'?'📝 ':''))))+
       (i===0?'Heute · '+kurz : i===1?'Gestern · '+kurz : kurz);
-    b.title=ru?'Ruhetag':(e.typ==='uebung'?'Übungstag — nur Übungen':(e.typ==='pause'?'Pause':'Lektion'));
-    if(e.typ==='uebung'||e.typ==='pause') b.classList.add('ue-tab');
+    b.title=ru?'Ruhetag':(e.typ==='uebung'?'Übungstag — nur Übungen':(e.typ==='pause'?'Pause':(e.typ==='pruefung'?'Prüfungstag (Sonntag)':'Lektion')));
+    if(e.typ==='uebung'||e.typ==='pause'||e.typ==='pruefung') b.classList.add('ue-tab');
     b.onclick=()=>{cur=i;render();};
     bar.appendChild(b);
   });
@@ -2406,6 +2407,26 @@ function renderRuhetagSeite(l,datum){
   h+='<section class="sk"><div class="sk-kopf"><h3>Wenn du magst: deine Wörter</h3><span class="sk-min">freiwillig</span></div>'+renderSRS()+'</section>';
   return h+renderSenden();
 }
+function renderPruefungSeite(l,datum){
+  /* Sonntag = Prüfungstag. Der Inhalt (Teil 1 + 2) wird auf ihr Signal gebaut; hier
+     steht, was der Tag ist, damit sie nicht eine Lektion erwartet. */
+  const nr=(l&&l.zyklus&&l.zyklus.lektion)||'';
+  return '<div class="block"><span class="kind k-tg">📝 Prüfungstag · Sonntag</span>'+
+    '<h3>Heute ist der Tag der Wochenprüfung.</h3>'+
+    '<p class="fr">Le dimanche, on ne fait pas de leçon : on <b>teste toute la semaine</b> '+
+    '(lundi → samedi). L\'examen a deux parties, comme ton examen B1 en classe : '+
+    '<b>Lesen · Hören · Sprachbausteine · Schreiben · Sprechen</b>, noté à la fin.</p>'+
+    '<div class="tipbox"><b>Comment ça marche :</b><ul class="ex">'+
+    '<li><span class="de">Tu me préviens jeudi ou vendredi</span><span class="tr">quand tu es prête, selon ton service</span></li>'+
+    '<li><span class="de">Je prépare l\'examen de la semaine</span><span class="tr">Teil 1 + Teil 2, sur ce que tu as vu</span></li>'+
+    '<li><span class="de">Tu écris tes réponses et tu me les envoies ici</span><span class="tr">je corrige le contenu et la langue</span></li>'+
+    '<li><span class="de">Note + tes 7 baustelles dans le Fehlerheft</span><span class="tr">pour voir ce qui monte et ce qui manque</span></li>'+
+    '</ul></div>'+
+    '<div class="goldbox">Pas encore d\'examen prêt pour aujourd\'hui ? Écris-moi '+
+    '« l\'examen de ce week-end » et je le construis. En attendant, tu peux réviser tes '+
+    'mots et ton Fehlerheft.</div>'+
+    '</div>';
+}
 function renderUebungstagSeite(l,datum){
   if(!l) return '';
   const d=alsDatum(datum), tag=d?WOCHENTAGE[d.getDay()]:'';
@@ -2441,12 +2462,14 @@ function render(){
   const akt=bar.children[cur];
   if(akt&&akt.scrollIntoView) akt.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
   const eintrag=TAGE[cur]; if(!eintrag) return;
-  const l=eintrag.l, pause=eintrag.typ==='pause', ueb=eintrag.typ==='uebung'||pause;
+  const l=eintrag.l, pause=eintrag.typ==='pause', pruef=eintrag.typ==='pruefung', ueb=eintrag.typ==='uebung'||pause;
   const ruhe=ueb&&!pause&&istRuhetag(eintrag);
   document.getElementById('dayTitle').textContent=fmtDate(eintrag.datum).lang;
   const nr=(l.zyklus&&l.zyklus.lektion)||(LEKTIONEN.indexOf(l)>=0?LEKTIONEN.length-LEKTIONEN.indexOf(l):1);
   document.getElementById('daySub').textContent = pause
     ? 'Pause · Deutsch täglich geht am '+fmtDate(weiterNach(eintrag.p.bis)).kurz+' weiter'
+    : pruef
+    ? 'Prüfungstag (Sonntag) · die Prüfung über die ganze Woche'
     : ruhe
     ? 'Ruhetag · Wochenrückblick, wenn du magst · nach Lektion '+nr
     : ueb
@@ -2459,6 +2482,7 @@ function render(){
   bVor.textContent = bVor.disabled ? 'Heute ›' : tagName(cur-1)+' ›';
   document.getElementById('wo').textContent =
     pause ? (cur===0?'Heute ist Pause':'Pause am '+fmtDate(eintrag.datum).kurz)
+    : pruef ? (cur===0?'Heute ist Prüfungstag':'Prüfungstag am '+fmtDate(eintrag.datum).kurz)
     : ruhe ? (cur===0?'Heute ist Ruhetag':'Ruhetag am '+fmtDate(eintrag.datum).kurz)
     : cur===0 ? (ueb?'Heute ist Übungstag — nur Übungen':'Du bist bei der heutigen Lektion')
             : (ueb?'Übungstag vom ':'Lektion vom ')+fmtDate(eintrag.datum).kurz;
@@ -2489,6 +2513,7 @@ function render(){
         const iso=isoVon(d), lbl=W[d.getDay()]+' '+String(d.getDate()).padStart(2,'0')+'.';
         let kls=(i===0?'jetzt ':''), tip='';
         if(pauseVon(iso)){ kls+='uebung'; tip='Pause'; }
+        else if(istPruefungstag(d)){ kls+='probetag'; tip='Prüfungstag (Sonntag) — die Wochenprüfung'; }
         else if(istRuhetag({datum:iso})){ kls+='uebung'; tip='Ruhetag · Wochenrückblick, wenn du magst'; }
         else if(!istLektionsTag(d)){ kls+='uebung'; tip='Übungstag — die letzte Lektion festigen'; }
         else{
@@ -2594,6 +2619,8 @@ function render(){
   const hoertext=hoertextVon(l);
   document.getElementById('content').innerHTML = pause
     ? renderPauseSeite(l,eintrag)
+    : pruef
+    ? renderPruefungSeite(l,eintrag.datum)
     : ueb
     ? renderUebungstagSeite(l,eintrag.datum)
     : renderLektionsSeite(l,eintrag.datum,cur);
@@ -2601,7 +2628,7 @@ function render(){
   if(document.querySelector('.dk-tempo')) dkSetRate(dkRate);
   tgWiederherstellen();
   vokabelnHerstellen();
-  planVerdrahten(eintrag.datum,pause?[]:(eintrag.typ==='uebung'?UE_SCHRITTE:PLAN_SCHRITTE));
+  planVerdrahten(eintrag.datum,(pause||pruef)?[]:(eintrag.typ==='uebung'?UE_SCHRITTE:PLAN_SCHRITTE));
   srsStart();
   window.scrollTo({top:0,behavior:'smooth'});
 }
@@ -2609,22 +2636,26 @@ function render(){
    Alles wird aus den Lektionen und dem heutigen Datum gerechnet, nichts ist
    fest eingetragen. Das Ziel ist, dass sie beim Öffnen sofort sieht, wie weit
    sie ist — und nicht nur die Lektion von heute. */
-const ETAPPE_ENDE='2027-07-12', LEKTIONEN_GESAMT=99, THEMEN_GESAMT=29, PRO_THEMA=3, RUHETAG=0;
+const ETAPPE_ENDE='2027-08-13', LEKTIONEN_GESAMT=99, THEMEN_GESAMT=29, PRO_THEMA=3, RUHETAG=0;
 /* Seit 23.10.2026 (ihre Wahl): eine Lektion jeden zweiten Tag, auch sonntags, das B1-Programm
    einmal — L1–87 die 29 Themen, L88–99 Wiederholung. Dieselbe Regel wie heute.py. */
 const WECHSEL='2026-12-26', TAKT=2, KURS_B11=45, GRAMMATIK_LEKTIONEN=87;
+/* Seit 02.01.2027 (ihr Wunsch): der Sonntag ist Prüfungstag, keine Lektion. Der
+   Zwei-Tage-Takt läuft über die übrigen Tage weiter — dieselbe Regel wie heute.py. */
+function istPruefungstag(d){ const iso=isoVon(d); return iso>=START_DATUM&&!pauseVon(iso)&&d.getDay()===0; }
 function istLektionsTag(d){
-  const iso=isoVon(d); if(iso<START_DATUM||pauseVon(iso)) return false;
-  if(iso<=WECHSEL) return d.getDay()!==RUHETAG;
-  const tage=Math.round((d-alsDatum(WECHSEL))/86400000)-pausentageZwischen(WECHSEL,iso);
-  return tage%TAKT===0;
+  const iso=isoVon(d); if(iso<START_DATUM||pauseVon(iso)||d.getDay()===0) return false;
+  let n=0; for(let x=alsDatum(START_DATUM); x&&isoVon(x)<iso; x.setDate(x.getDate()+1)){
+    if(x.getDay()!==0&&!pauseVon(isoVon(x))) n++;
+  }
+  return n%TAKT===0;
 }
 function lektionAm(iso){
   const a=alsDatum(START_DATUM), b=alsDatum(iso); if(!a||!b||b<a) return 0;
   let n=0; for(let d=new Date(a); d<=b; d.setDate(d.getDate()+1)){ if(istLektionsTag(d)) n++; }
   return n;
 }
-function probeAm(d){ return !!d&&d.getDay()===6&&isoVon(d)>WECHSEL&&istLektionsTag(d); }
+function probeAm(d){ return false; }   /* seit 02.01.2027: Prüfung ist der Sonntag, kein probe-Block in der Lektion */
 
 /* ---- Lernfortschritt: Mots sus, Serie, 7-Tage-Aktivität ----
    Alles aus dem localStorage dieses Geräts (wie die Vokabelhaken selbst). */

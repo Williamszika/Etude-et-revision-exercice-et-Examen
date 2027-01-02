@@ -44,6 +44,22 @@ Pausen- und Kurs-Datumstabellen) sind damit für die Zeitrechnung überholt** �
 (Blöcke, B1, nichts erfinden, Wochenend-Prüfung) gelten unverändert. `b1.html`/`einstufungen.json` tragen die
 alten Daten noch; bei nächster Gelegenheit nachziehen.
 
+### ★★★ SEIT 02.01.2027: nur der SONNTAG ist Prüfungstag — gewinnt gegen „Sa + So = Prüfung"
+
+Ihr Wunsch am 02.01.2027: *„on fait l'examen que le dimanche, les autres jours on fait comme d'habitude."*
+Also: **Sonntag = Prüfungstag** (die ganze Wochenprüfung, Teil 1 + 2), **keine Lektion**. Die übrigen Tage
+laufen **wie gewohnt** weiter — eine Lektion **jeden zweiten Tag** (Lektion · Übungstag · Lektion …), der
+Samstag ist ein ganz normaler Tag in diesem Takt.
+
+`heute.py`: neu **`ist_pruefungstag(d)` = Sonntag**; `ist_lektionstag` schließt den Sonntag aus und zählt den
+Zwei-Tage-Takt **über die Nicht-Sonntage** (`_lernindex`), `probe_am` → immer False. Der `status` kennt die
+neue Art **`PRUEFUNGSTAG`**. Das Template rechnet identisch (`istPruefungstag`/`istLektionsTag`), `baueTage`
+macht aus jedem Sonntag einen `typ:'pruefung'`-Tag mit eigener Seite (`renderPruefungSeite`, 📝-Reiter). Weil
+rund ein Tag pro Woche aus dem Lektionstakt fällt, **endet L99 jetzt am 13.08.2027** (statt 12.07.). Geprüft:
+02.01. Übungstag · 03.01. PRÜFUNG · 04.01. L4 · 11.01. L7. JS `node --check` sauber, Seite lädt ohne Fehler.
+**Die Sa-+-So-Teilung der 09.12-Regel unten ist damit überholt** — die Prüfung ist **ein Tag, der Sonntag**;
+Inhalt, Format (alle Teile) und „von ihr ausgelöst" bleiben wie im 09.12-Abschnitt.
+
 ### ★★★ SEIT 09.12.2026: Wochenende = Prüfung — gewinnt gegen die „Probeprüfung jeden zweiten Samstag“
 
 Ihr Wunsch am 09.12.2026: *„les samedis et les dimanches soient pour les examens. Examen 1, partie 1,
